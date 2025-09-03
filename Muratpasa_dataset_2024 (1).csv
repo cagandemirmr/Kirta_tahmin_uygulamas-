@@ -1,0 +1,751 @@
+,id,neighborhood,price,gross_area,net_area,Number_of_rooms,building_age,story,story_building,heating_type,baths,balconies,elevator,parking,furnishing,residential_complex,dues,deposit,owner,beds,saloon,total_rooms
+0,1,Bayındır,15000.0,90.0,80.0,2+1,23,Ground Floor,4.0,Air Conditioner,1.0,0,0,Open Parking Lot,1,0,100,15000,0,2.0,1.0,3.0
+1,2,Çaybaşı,29000.0,145.0,135.0,3+1,0,1,5.0,Combi Boiler (Natural Gas),1.0,1,1,Indoor Parking,0,1,1500,30000,0,3.0,1.0,4.0
+2,3,Güzeloba,24750.0,145.0,130.0,3+1,13,3,4.0,Air Conditioner,1.0,1,0,Open Parking Lot,0,0,500,25000,1,3.0,1.0,4.0
+3,4,Şirinyalı,30000.0,230.0,200.0,3+1,8,2,3.0,Natural Gas Heater,2.0,0,0,Open Parking Lot,1,0,0,30000,0,3.0,1.0,4.0
+4,5,Çağlayan,37500.0,320.0,300.0,4+2,18,8,8.0,Air Conditioner,3.0,1,1,Open Parking Lot,0,1,0,37500,0,4.0,2.0,6.0
+5,6,Kızılsaray,25000.0,140.0,130.0,3+1,28,Basement Level -2,10.0,Air Conditioner,1.0,1,1,None,1,0,0,50000,1,3.0,1.0,4.0
+6,7,Zerdalilik,13000.0,120.0,115.0,3+1,32,1,3.0,Air Conditioner,1.0,1,0,Open Parking Lot,0,0,100,13000,0,3.0,1.0,4.0
+7,8,Kızılarık,14000.0,100.0,90.0,2+1,8,3,4.0,Air Conditioner,1.0,1,1,Open Parking Lot,0,0,0,0,0,2.0,1.0,3.0
+8,9,Meydankavağı,25000.0,155.0,145.0,3+1,13,6,9.0,Combi Boiler (Natural Gas),1.0,1,1,Open Parking Lot,0,1,0,25000,0,3.0,1.0,4.0
+9,10,Yenigün,11500.0,85.0,80.0,2+1,23,4,4.0,Air Conditioner,1.0,1,0,None,0,0,0,22000,0,2.0,1.0,3.0
+10,11,Meltem,24000.0,130.0,120.0,3+1,28,1,8.0,Air Conditioner,1.0,1,1,Open Parking Lot,1,1,0,44000,0,3.0,1.0,4.0
+11,12,Elmalı,15800.0,40.0,35.0,1+1,32,4,4.0,Underfloor Heating,1.0,0,0,None,1,0,0,0,0,1.0,1.0,2.0
+12,13,Güvenlik,11000.0,25.0,20.0,1+0,1,1,5.0,Air Conditioner,1.0,0,0,Open Parking Lot,1,0,0,10000,0,1.0,0.0,1.0
+13,14,Gebizli,15000.0,70.0,60.0,1+1,8,Ground Floor,4.0,Air Conditioner,1.0,0,1,Open Parking Lot,0,0,0,0,0,1.0,1.0,2.0
+14,15,Muratpaşa,12500.0,100.0,95.0,2+1,23,4,4.0,Air Conditioner,1.0,1,0,None,0,0,0,0,0,2.0,1.0,3.0
+15,16,Çağlayan,13000.0,70.0,60.0,1+1,13,Ground Floor,11.0,None,1.0,0,1,Open Parking Lot,0,1,1200,13000,0,1.0,1.0,2.0
+16,17,Güzeloba,15000.0,75.0,70.0,1+1,23,Raised Entrance,2.0,Air Conditioner,1.0,1,0,Open Parking Lot,1,1,0,15000,0,1.0,1.0,2.0
+17,18,Çağlayan,55000.0,245.0,225.0,4+1,8,4,4.0,Combi Boiler (Natural Gas),3.0,1,1,Open & Indoor Parking,0,1,2000,60000,0,4.0,1.0,5.0
+18,19,Güzeloba,17000.0,65.0,60.0,1+1,8,Raised Entrance,2.0,Combi Boiler (Electric),1.0,1,0,Open Parking Lot,1,0,0,30000,0,1.0,1.0,2.0
+19,20,Güzeloba,29000.0,170.0,160.0,3+1,8,2,2.0,Air Conditioner,2.0,1,0,Open Parking Lot,1,0,0,0,0,3.0,1.0,4.0
+20,21,Çağlayan,18000.0,60.0,55.0,1+1,13,Ground Floor,4.0,Air Conditioner,1.0,1,1,Open Parking Lot,0,0,0,18000,0,1.0,1.0,2.0
+21,22,Etiler,13500.0,120.0,110.0,3+1,23,Ground Floor,3.0,None,1.0,1,0,Open Parking Lot,0,0,50,20000,0,3.0,1.0,4.0
+22,23,Fener,40000.0,200.0,190.0,3+1,18,1,11.0,Air Conditioner,1.0,1,1,Open Parking Lot,0,0,0,40000,0,3.0,1.0,4.0
+23,25,Güzeloba,40000.0,210.0,180.0,4+1,8,2,3.0,Air Conditioner,2.0,1,0,Open Parking Lot,1,0,50,50000,0,4.0,1.0,5.0
+24,26,Şirinyalı,25000.0,165.0,150.0,3+1,23,3,4.0,Combi Boiler (Natural Gas),2.0,1,1,Open Parking Lot,1,0,0,50000,0,3.0,1.0,4.0
+25,27,Yüksekalan,16000.0,105.0,95.0,2+1,13,4,5.0,Air Conditioner,2.0,1,1,Open Parking Lot,0,0,100,16000,0,2.0,1.0,3.0
+26,28,Güzeloba,45000.0,160.0,150.0,3+1,13,Ground Floor,4.0,Air Conditioner,1.0,1,0,Open Parking Lot,0,1,0,80000,0,3.0,1.0,4.0
+27,29,Çağlayan,55000.0,120.0,110.0,2+1,8,7,10.0,Combi Boiler (Natural Gas),2.0,1,1,Open & Indoor Parking,0,1,2910,50000,1,2.0,1.0,3.0
+28,30,Güzeloba,15000.0,90.0,80.0,2+1,18,2,3.0,Air Conditioner,1.0,1,1,Open Parking Lot,1,0,100,15000,0,2.0,1.0,3.0
+29,31,Meydankavağı,16500.0,150.0,140.0,3+1,18,1,8.0,Air Conditioner,1.0,1,1,Open Parking Lot,0,0,0,16500,0,3.0,1.0,4.0
+30,32,Elmalı,25000.0,150.0,140.0,3+1,32,4,7.0,Air Conditioner,1.0,1,1,None,0,1,500,25000,0,3.0,1.0,4.0
+31,33,Varlık,15000.0,135.0,125.0,3+1,23,1,5.0,Air Conditioner,1.0,1,0,Open Parking Lot,1,0,0,0,0,3.0,1.0,4.0
+32,34,Fener,19000.0,50.0,45.0,1+1,18,3,15.0,Air Conditioner,1.0,0,1,Open Parking Lot,1,0,750,19000,0,1.0,1.0,2.0
+33,35,Konuksever,15000.0,100.0,90.0,2+1,18,3,3.0,None,1.0,1,0,Open Parking Lot,0,0,100,15000,1,2.0,1.0,3.0
+34,37,Doğuyaka,20000.0,100.0,85.0,2+1,8,1,5.0,Combi Boiler (Natural Gas),1.0,1,1,Open Parking Lot,1,0,300,30000,1,2.0,1.0,3.0
+35,39,Fener,70000.0,210.0,190.0,3+1,23,11,13.0,Combi Boiler (Natural Gas),1.0,1,1,Open & Indoor Parking,0,1,70000,0,0,3.0,1.0,4.0
+36,40,Bayındır,18000.0,145.0,130.0,3+1,23,2,4.0,Air Conditioner,1.0,1,0,Open Parking Lot,1,0,70,20000,0,3.0,1.0,4.0
+37,41,Haşimişcan,24000.0,135.0,125.0,3+1,23,6,7.0,None,2.0,1,1,None,0,0,0,27000,0,3.0,1.0,4.0
+38,42,Yüksekalan,23000.0,120.0,110.0,2+1,4,3,4.0,Combi Boiler (Natural Gas),2.0,1,1,Open Parking Lot,1,0,0,23000,0,2.0,1.0,3.0
+39,43,Gençlik,26000.0,145.0,120.0,3+1,28,5,7.0,Air Conditioner,1.0,1,1,None,1,0,165,50000,0,3.0,1.0,4.0
+40,45,Şirinyalı,30000.0,170.0,160.0,2+1,18,Raised Entrance,6.0,Air Conditioner,2.0,1,1,None,1,0,0,0,0,2.0,1.0,3.0
+41,46,Çaybaşı,16000.0,85.0,70.0,2+1,13,1,5.0,Air Conditioner,1.0,0,1,None,0,0,300,16000,0,2.0,1.0,3.0
+42,47,Güzeloba,30000.0,90.0,85.0,2+1,8,1,2.0,Air Conditioner,2.0,1,0,Open Parking Lot,1,1,1200,30000,0,2.0,1.0,3.0
+43,48,Yüksekalan,21000.0,100.0,90.0,2+1,28,4,7.0,Air Conditioner,1.0,1,1,None,0,0,250,25000,0,2.0,1.0,3.0
+44,50,Güzeloba,21000.0,55.0,50.0,1+1,3,2,2.0,Air Conditioner,1.0,0,1,Indoor Parking,1,1,1000,35000,0,1.0,1.0,2.0
+45,51,Elmalı,15000.0,60.0,50.0,1+1,32,1,7.0,Air Conditioner,1.0,0,1,None,1,0,250,0,0,1.0,1.0,2.0
+46,52,Kızılarık,18500.0,130.0,120.0,3+1,8,2,4.0,Air Conditioner,1.0,1,1,Open Parking Lot,0,0,0,18500,0,3.0,1.0,4.0
+47,53,Güzeloba,13500.0,55.0,50.0,1+1,8,Raised Entrance,2.0,Air Conditioner,1.0,1,0,Open Parking Lot,1,0,200,25000,0,1.0,1.0,2.0
+48,54,Fener,21000.0,70.0,60.0,1+1,8,Garden Floor,2.0,Air Conditioner,1.0,0,0,None,1,0,0,21000,0,1.0,1.0,2.0
+49,55,Yeşilbahçe,95000.0,195.0,185.0,3+1,13,10,10.0,Combi Boiler (Natural Gas),2.0,1,1,Open Parking Lot,1,1,0,95000,0,3.0,1.0,4.0
+50,56,Bayındır,24500.0,100.0,95.0,2+1,4,1,4.0,Combi Boiler (Natural Gas),1.0,1,1,Open Parking Lot,1,0,0,0,1,2.0,1.0,3.0
+51,57,Fener,48000.0,185.0,175.0,3+1,28,9,10.0,Combi Boiler (Natural Gas),1.0,1,1,Open Parking Lot,0,0,300,48000,0,3.0,1.0,4.0
+52,58,Güzeloba,35000.0,95.0,90.0,2+1,2,2,2.0,Air Conditioner,1.0,1,0,Indoor Parking,0,1,1000,50000,0,2.0,1.0,3.0
+53,59,Sedir,22000.0,105.0,90.0,2+1,0,3,4.0,Combi Boiler (Natural Gas),1.0,1,1,Open Parking Lot,0,0,350,44000,0,2.0,1.0,3.0
+54,60,Yeşilbahçe,15000.0,75.0,60.0,1+1,13,Raised Entrance,4.0,Air Conditioner,1.0,1,0,Open Parking Lot,1,1,200,25000,0,1.0,1.0,2.0
+55,61,Sinan,20000.0,110.0,100.0,2+1,4,3,4.0,Air Conditioner,2.0,1,0,None,1,0,0,30000,0,2.0,1.0,3.0
+56,62,Çağlayan,20000.0,160.0,130.0,3+1,23,3,6.0,Air Conditioner,2.0,1,1,Open Parking Lot,0,0,0,0,0,3.0,1.0,4.0
+57,63,Fener,27000.0,230.0,220.0,3+1,23,2,8.0,Combi Boiler (Natural Gas),1.0,1,1,Open Parking Lot,0,0,300,0,0,3.0,1.0,4.0
+58,64,Etiler,15000.0,110.0,100.0,2+1,18,3,3.0,Air Conditioner,1.0,1,0,Open Parking Lot,1,0,150,15000,0,2.0,1.0,3.0
+59,65,Deniz,15000.0,100.0,85.0,2+1,32,1,4.0,Air Conditioner,1.0,1,0,None,0,0,0,15000,0,2.0,1.0,3.0
+60,66,Deniz,25000.0,152.0,140.0,3+1,28,6,7.0,Combi Boiler (Natural Gas),1.0,1,1,None,0,0,0,0,0,3.0,1.0,4.0
+61,67,Kızılarık,13000.0,100.0,90.0,2+1,8,3,4.0,Stove,1.0,1,1,None,0,0,0,0,0,2.0,1.0,3.0
+62,68,Gençlik,42500.0,105.0,95.0,2+1,8,2,6.0,Combi Boiler (Natural Gas),2.0,1,1,Open Parking Lot,0,0,1500,35000,0,2.0,1.0,3.0
+63,69,Çaybaşı,21500.0,100.0,90.0,2+1,8,Garden Floor,5.0,Air Conditioner,1.0,1,0,Open Parking Lot,0,0,150,21500,1,2.0,1.0,3.0
+64,70,Etiler,13500.0,145.0,140.0,3+1,23,Ground Floor,3.0,Air Conditioner,1.0,1,0,Open Parking Lot,0,0,0,20000,0,3.0,1.0,4.0
+65,71,Çağlayan,15000.0,80.0,65.0,1+1,18,4,4.0,Air Conditioner,1.0,1,1,Open Parking Lot,1,0,100,15000,0,1.0,1.0,2.0
+66,73,Güzeloba,25000.0,110.0,100.0,2+1,0,2,2.0,Combi Boiler (Natural Gas),2.0,1,0,None,1,0,1000,25000,0,2.0,1.0,3.0
+67,74,Güzeloba,20000.0,105.0,90.0,2+1,23,Villa,2.0,Air Conditioner,1.0,1,0,Open Parking Lot,1,0,0,20000,0,2.0,1.0,3.0
+68,75,Güzeloba,19000.0,65.0,60.0,1+1,13,Raised Entrance,6.0,Combi Boiler (Natural Gas),1.0,1,1,Open Parking Lot,1,1,1000,19000,0,1.0,1.0,2.0
+69,76,Çağlayan,20000.0,70.0,60.0,1+1,4,3,3.0,Air Conditioner,1.0,1,1,Open Parking Lot,1,0,0,20000,0,1.0,1.0,2.0
+70,77,Fener,80000.0,210.0,190.0,3+1,23,11,13.0,Combi Boiler (Natural Gas),1.0,1,1,Open & Indoor Parking,1,1,0,160000,0,3.0,1.0,4.0
+71,78,Meydankavağı,25000.0,110.0,90.0,2+1,4,1,4.0,Air Conditioner,1.0,1,1,Open Parking Lot,1,0,0,25000,0,2.0,1.0,3.0
+72,79,Çağlayan,15000.0,45.0,40.0,1+1,8,Raised Entrance,4.0,Air Conditioner,1.0,1,1,Open Parking Lot,0,0,400,20000,0,1.0,1.0,2.0
+73,81,Fener,28000.0,180.0,160.0,3+1,18,13,14.0,Air Conditioner,2.0,1,1,Open Parking Lot,0,0,700,30000,0,3.0,1.0,4.0
+74,82,Güzeloba,13000.0,80.0,70.0,2+1,18,Raised Entrance,2.0,None,1.0,1,0,Open Parking Lot,0,1,50,13000,0,2.0,1.0,3.0
+75,83,Altındağ,14000.0,130.0,94.0,3+1,32,7,7.0,Air Conditioner,1.0,1,1,Open Parking Lot,0,0,150,14000,0,3.0,1.0,4.0
+76,84,Şirinyalı,75000.0,200.0,180.0,4+1,18,5,12.0,Combi Boiler (Natural Gas),2.0,1,1,Open & Indoor Parking,0,1,0,0,0,4.0,1.0,5.0
+77,85,Muratpaşa,13000.0,135.0,125.0,2+1,23,3,4.0,Air Conditioner,1.0,1,0,Open Parking Lot,0,0,0,14000,0,2.0,1.0,3.0
+78,86,Güzeloba,15000.0,85.0,75.0,1+1,18,Garden Floor,2.0,Combi Boiler (Natural Gas),1.0,1,0,Open Parking Lot,1,1,1000,20000,0,1.0,1.0,2.0
+79,87,Çağlayan,35000.0,190.0,175.0,3+1,8,3,9.0,Combi Boiler (Natural Gas),2.0,1,1,Open Parking Lot,0,1,1000,70000,0,3.0,1.0,4.0
+80,88,Güvenlik,16000.0,90.0,75.0,2+1,8,2,3.0,None,1.0,1,1,Open Parking Lot,0,0,0,16000,0,2.0,1.0,3.0
+81,89,Şirinyalı,30000.0,210.0,190.0,5+1,18,12,13.0,None,2.0,1,1,Open Parking Lot,0,0,900,0,0,5.0,1.0,6.0
+82,90,Gebizli,18500.0,100.0,85.0,2+1,13,4,6.0,Air Conditioner,1.0,1,1,Open Parking Lot,1,1,0,18500,0,2.0,1.0,3.0
+83,91,Fener,25000.0,115.0,110.0,3+1,13,11,13.0,Air Conditioner,1.0,1,1,Open Parking Lot,1,1,0,25000,0,3.0,1.0,4.0
+84,92,Güzeloba,17000.0,105.0,90.0,2+1,13,1,2.0,None,2.0,1,0,None,0,0,0,17000,0,2.0,1.0,3.0
+85,93,Elmalı,12500.0,50.0,40.0,1+1,28,3,4.0,Air Conditioner,1.0,1,1,None,1,0,70,12500,0,1.0,1.0,2.0
+86,94,Güzeloba,47000.0,160.0,145.0,3+1,13,8,10.0,Combi Boiler (Natural Gas),2.0,1,1,Open Parking Lot,1,1,0,47000,0,3.0,1.0,4.0
+87,95,Güzeloba,14000.0,60.0,50.0,1+1,13,Garden Floor,2.0,Air Conditioner,1.0,1,0,None,1,0,150,20000,0,1.0,1.0,2.0
+88,96,Varlık,25000.0,110.0,105.0,3+1,3,3,6.0,Combi Boiler (Natural Gas),1.0,1,1,Open Parking Lot,1,1,0,0,0,3.0,1.0,4.0
+89,97,Çağlayan,30000.0,200.0,160.0,4+1,18,6,6.0,Air Conditioner,2.0,1,1,Open Parking Lot,1,1,0,0,0,4.0,1.0,5.0
+90,98,Güzeloba,14000.0,55.0,45.0,1+1,2,1,2.0,Air Conditioner,1.0,1,0,None,0,0,0,0,0,1.0,1.0,2.0
+91,99,Güzeloba,18000.0,55.0,50.0,1+1,8,Raised Entrance,2.0,Air Conditioner,1.0,1,0,Open Parking Lot,1,0,0,18500,0,1.0,1.0,2.0
+92,100,Dutlubahçe,13500.0,85.0,80.0,2+1,8,Raised Entrance,4.0,Air Conditioner,1.0,1,1,Open Parking Lot,0,0,0,13500,1,2.0,1.0,3.0
+93,101,Bahçelievler,50000.0,250.0,200.0,3+1,18,7,8.0,Air Conditioner,2.0,1,1,Open Parking Lot,0,0,0,0,0,3.0,1.0,4.0
+94,102,Güzeloba,31000.0,55.0,45.0,1+1,0,6,8.0,Air Conditioner,1.0,0,1,Indoor Parking,1,0,0,32500,0,1.0,1.0,2.0
+95,103,Sedir,16000.0,140.0,130.0,3+1,23,4,5.0,Air Conditioner,1.0,1,1,Open Parking Lot,0,0,100,16000,0,3.0,1.0,4.0
+96,104,Üçgen,13000.0,100.0,85.0,2+1,18,2,5.0,Air Conditioner,1.0,1,0,None,0,0,0,13000,0,2.0,1.0,3.0
+97,107,Fener,26000.0,90.0,85.0,2+1,13,1,2.0,Combi Boiler (Natural Gas),1.0,1,0,None,1,0,0,50000,0,2.0,1.0,3.0
+98,108,Çağlayan,28000.0,120.0,110.0,2+1,13,3,7.0,Combi Boiler (Natural Gas),1.0,1,1,Open Parking Lot,1,1,0,0,0,2.0,1.0,3.0
+99,109,Fener,22000.0,90.0,80.0,2+1,18,Garden Floor,3.0,Air Conditioner,1.0,1,0,None,1,0,0,0,0,2.0,1.0,3.0
+100,110,Kızılsaray,13500.0,100.0,90.0,2+1,23,Raised Entrance,3.0,Air Conditioner,1.0,1,1,None,0,0,0,15000,0,2.0,1.0,3.0
+101,112,Şirinyalı,35000.0,250.0,240.0,4+1,23,1,4.0,Air Conditioner,2.0,1,0,None,0,0,0,0,0,4.0,1.0,5.0
+102,113,Kızılarık,13000.0,100.0,95.0,2+1,8,2,5.0,Air Conditioner,1.0,1,1,Open Parking Lot,0,0,0,13000,1,2.0,1.0,3.0
+103,114,Fener,35000.0,95.0,85.0,2+1,4,3,3.0,Air Conditioner,1.0,1,0,Open Parking Lot,1,0,500,35000,1,2.0,1.0,3.0
+104,115,Güzeloba,15000.0,55.0,45.0,1+1,13,1,3.0,Air Conditioner,1.0,1,0,Open Parking Lot,1,1,250,13500,0,1.0,1.0,2.0
+105,116,Mehmetçik,15750.0,130.0,125.0,3+1,13,Ground Floor,4.0,Air Conditioner,1.0,1,1,Open Parking Lot,0,0,0,15750,1,3.0,1.0,4.0
+106,117,Şirinyalı,25000.0,180.0,165.0,3+1,18,3,4.0,None,1.0,1,1,Open Parking Lot,0,0,300,0,0,3.0,1.0,4.0
+107,118,Güzeloba,27000.0,95.0,85.0,2+1,8,8,8.0,Air Conditioner,1.0,1,1,Open Parking Lot,1,1,0,0,0,2.0,1.0,3.0
+108,120,Meltem,50000.0,160.0,150.0,3+1,28,4,8.0,Combi Boiler (Natural Gas),1.0,1,1,Open Parking Lot,1,0,800,50000,0,3.0,1.0,4.0
+109,121,Konuksever,12000.0,70.0,60.0,1+1,8,Raised Entrance,4.0,Air Conditioner,1.0,1,0,Open Parking Lot,0,0,0,0,0,1.0,1.0,2.0
+110,122,Güzeloba,32000.0,120.0,95.0,2+1,2,Garden Floor,2.0,Air Conditioner,1.0,1,1,Open Parking Lot,0,0,1500,30000,0,2.0,1.0,3.0
+111,123,Haşimişcan,12500.0,60.0,55.0,1+1,28,Basement Floor,4.0,Air Conditioner,1.0,0,0,Open Parking Lot,0,0,0,12500,0,1.0,1.0,2.0
+112,124,Güzeloba,25000.0,120.0,110.0,2+1,8,2,2.0,Air Conditioner,2.0,1,0,None,1,0,200,25000,0,2.0,1.0,3.0
+113,126,Güzeloba,15000.0,70.0,65.0,1+1,13,Garden Floor,3.0,Air Conditioner,1.0,1,0,Open Parking Lot,1,1,0,15500,0,1.0,1.0,2.0
+114,127,Şirinyalı,21000.0,175.0,165.0,3+1,23,3,4.0,Combi Boiler (Natural Gas),1.0,1,1,Open Parking Lot,0,0,250,21000,0,3.0,1.0,4.0
+115,128,Kışla,12000.0,135.0,125.0,2+1,23,1,4.0,Air Conditioner,1.0,1,0,Open Parking Lot,0,0,0,24000,0,2.0,1.0,3.0
+116,129,Güzeloba,22000.0,200.0,190.0,4+2,18,2,2.0,Air Conditioner,2.0,1,0,Open Parking Lot,0,1,350,22000,0,4.0,2.0,6.0
+117,131,Mehmetçik,20000.0,85.0,80.0,2+1,8,3,5.0,Central Heating (With Metering),2.0,1,1,Open & Indoor Parking,0,1,2000,0,0,2.0,1.0,3.0
+118,132,Muratpaşa,12500.0,75.0,65.0,1+1,13,3,5.0,Air Conditioner,1.0,0,1,Open Parking Lot,0,0,0,12500,0,1.0,1.0,2.0
+119,133,Fener,65000.0,280.0,250.0,4+1,23,6,10.0,Air Conditioner,3.0,1,1,Open & Indoor Parking,0,0,3500,65000,0,4.0,1.0,5.0
+120,134,Güzelbağ,15000.0,85.0,80.0,2+1,18,2,2.0,Air Conditioner,1.0,1,0,None,0,0,0,15000,0,2.0,1.0,3.0
+121,135,Gebizli,17000.0,70.0,60.0,1+1,0,4,5.0,Air Conditioner,1.0,1,1,Indoor Parking,1,1,350,17000,0,1.0,1.0,2.0
+122,136,Yeşilbahçe,26500.0,170.0,160.0,3+1,23,3,4.0,None,1.0,1,0,Open Parking Lot,0,0,250,25000,0,3.0,1.0,4.0
+123,137,Kızılarık,20000.0,140.0,120.0,3+1,4,2,5.0,Air Conditioner,1.0,1,1,Open & Indoor Parking,1,0,200,50000,1,3.0,1.0,4.0
+124,138,Yeşilbahçe,20000.0,160.0,150.0,3+1,23,5,7.0,None,1.0,1,1,Open Parking Lot,0,1,250,20000,0,3.0,1.0,4.0
+125,139,Güzeloba,18000.0,95.0,75.0,2+1,13,Garden Floor,3.0,Air Conditioner,1.0,1,0,None,0,0,250,36000,0,2.0,1.0,3.0
+126,140,Varlık,18000.0,110.0,100.0,2.5+1,23,6,7.0,Air Conditioner,1.0,1,1,Open Parking Lot,0,0,100,19000,0,2.5,1.0,3.5
+127,141,Gençlik,30000.0,155.0,145.0,3+1,23,3,4.0,Air Conditioner,1.0,1,0,Open Parking Lot,1,1,0,0,0,3.0,1.0,4.0
+128,142,Güzeloba,20000.0,65.0,55.0,1+1,2,1,2.0,Combi Boiler (Natural Gas),1.0,1,0,Open Parking Lot,1,0,700,20000,0,1.0,1.0,2.0
+129,143,Güvenlik,13500.0,60.0,50.0,1+1,0,Basement Floor,5.0,Air Conditioner,1.0,0,1,Open Parking Lot,1,0,0,0,0,1.0,1.0,2.0
+130,144,Yüksekalan,16000.0,165.0,150.0,3+1,32,6,7.0,Air Conditioner,1.0,1,1,None,0,0,0,16000,0,3.0,1.0,4.0
+131,145,Güzeloba,15000.0,65.0,60.0,1+1,8,2,8.0,Air Conditioner,1.0,0,1,Open Parking Lot,1,1,1000,15000,0,1.0,1.0,2.0
+132,146,Şirinyalı,30000.0,160.0,150.0,2+1,13,Raised Entrance,1.0,Air Conditioner,2.0,1,1,Open Parking Lot,1,0,200,0,0,2.0,1.0,3.0
+133,147,Çağlayan,22000.0,70.0,56.0,1+1,4,Raised Entrance,4.0,Combi Boiler (Natural Gas),1.0,1,1,Indoor Parking,1,0,400,0,0,1.0,1.0,2.0
+134,148,Cumhuriyet,12000.0,155.0,140.0,3+1,23,4,5.0,Air Conditioner,1.0,1,0,Open Parking Lot,0,0,100,12000,0,3.0,1.0,4.0
+135,149,Zerdalilik,16000.0,160.0,150.0,3+1,23,2,4.0,None,1.0,1,0,None,0,0,0,16000,0,3.0,1.0,4.0
+136,150,Üçgen,18000.0,95.0,90.0,2+1,8,4,8.0,None,1.0,1,1,None,0,0,0,18000,1,2.0,1.0,3.0
+137,151,Çağlayan,100000.0,400.0,350.0,5+1,18,9,9.0,Combi Boiler (Natural Gas),3.0,1,1,Open & Indoor Parking,0,0,2000,120000,0,5.0,1.0,6.0
+138,152,Fener,26000.0,85.0,75.0,2+1,8,1,2.0,Air Conditioner,1.0,1,0,Open Parking Lot,1,0,100,30000,0,2.0,1.0,3.0
+139,153,Güzeloba,11000.0,65.0,60.0,1+1,3,6,8.0,Air Conditioner,1.0,0,1,Open Parking Lot,0,0,700,0,0,1.0,1.0,2.0
+140,154,Kızıltoprak,12000.0,115.0,110.0,2+1,8,Raised Entrance,3.0,Air Conditioner,1.0,1,1,Open Parking Lot,1,0,150,12000,0,2.0,1.0,3.0
+141,155,Yeşilbahçe,58000.0,180.0,165.0,3+1,18,6,10.0,Combi Boiler (Natural Gas),1.0,1,1,Open Parking Lot,1,1,0,115000,0,3.0,1.0,4.0
+142,156,Güzeloba,17000.0,60.0,55.0,1+1,13,Garden Floor,3.0,Air Conditioner,1.0,1,0,None,1,0,100,30000,1,1.0,1.0,2.0
+143,157,Fener,17500.0,80.0,75.0,2+1,8,Raised Entrance,2.0,Air Conditioner,1.0,1,0,None,1,0,100,15000,0,2.0,1.0,3.0
+144,158,Şirinyalı,50000.0,235.0,200.0,4+1,18,4,4.0,Combi Boiler (Natural Gas),2.0,1,1,Open Parking Lot,0,0,300,100000,0,4.0,1.0,5.0
+145,159,Güzeloluk,15250.0,120.0,110.0,3+1,23,1,3.0,None,1.0,1,0,Open Parking Lot,0,1,300,16250,0,3.0,1.0,4.0
+146,160,Güzeloba,30000.0,85.0,70.0,2+1,4,1,1.0,Air Conditioner,1.0,1,0,Open Parking Lot,1,1,1750,30000,0,2.0,1.0,3.0
+147,162,Gençlik,27000.0,110.0,100.0,2+1,28,1,7.0,Air Conditioner,1.0,1,0,None,1,0,0,0,0,2.0,1.0,3.0
+148,163,Deniz,15000.0,50.0,40.0,1+1,1,Ground Floor,5.0,Air Conditioner,1.0,0,1,Open Parking Lot,1,0,0,20000,0,1.0,1.0,2.0
+149,164,Etiler,13000.0,140.0,130.0,3+1,13,Garden Floor,4.0,Air Conditioner,1.0,1,0,Open Parking Lot,0,0,0,0,0,3.0,1.0,4.0
+150,165,Güzeloba,18000.0,50.0,45.0,1+1,4,Ground Floor,3.0,None,1.0,1,1,Open Parking Lot,0,1,750,0,0,1.0,1.0,2.0
+151,166,Güzeloba,15000.0,70.0,65.0,1+1,18,Ground Floor,3.0,Air Conditioner,1.0,1,0,Open Parking Lot,1,1,10000,13000,0,1.0,1.0,2.0
+152,167,Yüksekalan,19000.0,160.0,150.0,3+1,18,2,2.0,Air Conditioner,1.0,1,0,None,1,0,0,25000,0,3.0,1.0,4.0
+153,168,Güzeloba,19500.0,70.0,60.0,1+1,8,Garden Floor,2.0,Air Conditioner,1.0,1,0,Open Parking Lot,1,1,0,19500,0,1.0,1.0,2.0
+154,169,Varlık,21000.0,135.0,120.0,3+1,28,1,7.0,Air Conditioner,1.0,1,1,Open Parking Lot,0,0,200,21000,0,3.0,1.0,4.0
+155,170,Çaybaşı,17000.0,75.0,70.0,2+1,2,2,3.0,None,1.0,1,1,Open Parking Lot,0,0,250,17000,0,2.0,1.0,3.0
+156,171,Güzeloba,18000.0,70.0,60.0,1+1,8,Garden Floor,2.0,Air Conditioner,1.0,1,1,Open Parking Lot,1,1,750,18000,0,1.0,1.0,2.0
+157,172,Güzeloba,22800.0,65.0,60.0,1+1,3,1,3.0,Air Conditioner,1.0,0,0,None,1,0,0,0,0,1.0,1.0,2.0
+158,173,Yeşilbahçe,32000.0,140.0,135.0,3+1,18,3,12.0,Air Conditioner,2.0,1,1,Open Parking Lot,1,1,850,0,0,3.0,1.0,4.0
+159,174,Varlık,14000.0,120.0,110.0,2+1,28,5,5.0,Air Conditioner,1.0,1,0,Open Parking Lot,0,0,0,0,0,2.0,1.0,3.0
+160,175,Güzeloba,25000.0,110.0,100.0,2+1,32,1,3.0,Air Conditioner,1.0,1,0,None,1,1,0,25000,0,2.0,1.0,3.0
+161,176,Güvenlik,17000.0,145.0,135.0,3+1,18,1,7.0,Air Conditioner,1.0,1,1,Open Parking Lot,0,0,350,17000,0,3.0,1.0,4.0
+162,177,Güzeloba,20000.0,60.0,40.0,1+1,4,2,3.0,Air Conditioner,1.0,1,1,Open Parking Lot,1,0,400,40000,0,1.0,1.0,2.0
+163,180,Kışla,15000.0,130.0,120.0,2+1,18,3,4.0,Fireplace,1.0,1,0,None,1,0,30,12000,0,2.0,1.0,3.0
+164,181,Meydankavağı,21000.0,140.0,130.0,3+1,18,Garden Floor,10.0,Air Conditioner,1.0,1,1,Open Parking Lot,0,1,2000,20000,0,3.0,1.0,4.0
+165,182,Güzeloba,17000.0,65.0,60.0,2+1,13,Ground Floor,5.0,Air Conditioner,1.0,1,1,Open Parking Lot,1,0,150,34000,0,2.0,1.0,3.0
+166,183,Haşimişcan,12500.0,135.0,125.0,3+1,28,3,4.0,None,1.0,1,0,None,0,0,100,12500,0,3.0,1.0,4.0
+167,184,Meydankavağı,22000.0,150.0,140.0,3+1,13,2,4.0,None,1.0,1,1,Open Parking Lot,0,1,250,0,0,3.0,1.0,4.0
+168,185,Çağlayan,30000.0,160.0,140.0,3+1,13,4,10.0,Combi Boiler (Natural Gas),1.0,1,1,Open Parking Lot,1,1,400,60000,0,3.0,1.0,4.0
+169,186,Güzelbağ,20000.0,90.0,75.0,2+1,13,1,2.0,Combi Boiler (Natural Gas),1.0,1,0,None,0,0,200,20000,0,2.0,1.0,3.0
+170,187,Şirinyalı,25000.0,168.0,160.0,3+1,23,2,4.0,Combi Boiler (Natural Gas),1.0,1,0,Open Parking Lot,0,0,50,25000,0,3.0,1.0,4.0
+171,188,Şirinyalı,20000.0,110.0,100.0,2+1,18,2,4.0,None,1.0,1,1,Open Parking Lot,0,0,0,0,0,2.0,1.0,3.0
+172,189,Bayındır,14500.0,70.0,60.0,1+1,8,1,5.0,Air Conditioner,1.0,1,1,Open Parking Lot,1,0,0,0,0,1.0,1.0,2.0
+173,190,Güzeloba,28500.0,170.0,155.0,3+1,18,5,6.0,Air Conditioner,1.0,1,1,Open Parking Lot,1,0,800,30000,0,3.0,1.0,4.0
+174,191,Yeşilbahçe,30000.0,150.0,140.0,3+1,18,3,11.0,Air Conditioner,2.0,1,1,Open Parking Lot,1,0,0,25000,0,3.0,1.0,4.0
+175,192,Altındağ,17000.0,130.0,110.0,2+1,23,1,8.0,Air Conditioner,1.0,1,1,Open Parking Lot,0,0,200,18000,1,2.0,1.0,3.0
+176,193,Haşimişcan,12000.0,60.0,55.0,1+1,28,Basement Floor,4.0,Air Conditioner,1.0,0,0,Open Parking Lot,0,0,0,12500,0,1.0,1.0,2.0
+177,194,Meydankavağı,16500.0,150.0,140.0,3+1,18,1,8.0,Air Conditioner,1.0,1,1,Open Parking Lot,0,0,0,16500,1,3.0,1.0,4.0
+178,196,Fener,25000.0,165.0,155.0,3+1,18,7,8.0,Air Conditioner,1.0,1,1,Open Parking Lot,1,1,300,25000,0,3.0,1.0,4.0
+179,197,Kızılarık,12000.0,107.0,90.0,2+1,8,2,4.0,Air Conditioner,1.0,1,1,Open Parking Lot,0,0,0,12000,0,2.0,1.0,3.0
+180,199,Yenigün,18000.0,100.0,85.0,2+1,13,4,4.0,Combi Boiler (Natural Gas),1.0,1,0,Open Parking Lot,1,0,0,0,0,2.0,1.0,3.0
+181,200,Fener,26000.0,100.0,96.0,2+1,13,1,3.0,Air Conditioner,1.0,1,0,None,1,0,0,0,0,2.0,1.0,3.0
+182,201,Fener,22500.0,80.0,60.0,2+1,8,Garden Floor,2.0,Combi Boiler (Natural Gas),1.0,1,0,None,0,1,0,50000,0,2.0,1.0,3.0
+183,203,Kızılsaray,18000.0,60.0,50.0,1+1,18,1,3.0,Air Conditioner,1.0,1,0,None,1,0,100,18000,0,1.0,1.0,2.0
+184,204,Meltem,26000.0,140.0,130.0,3+1,23,11,13.0,Air Conditioner,2.0,1,1,None,0,1,400,26000,0,3.0,1.0,4.0
+185,205,Soğuksu,15000.0,125.0,110.0,3+1,23,5,5.0,Air Conditioner,1.0,1,0,Open Parking Lot,0,0,0,15000,0,3.0,1.0,4.0
+186,206,Çağlayan,30000.0,150.0,135.0,3+1,18,9,10.0,Air Conditioner,1.0,1,1,Open Parking Lot,1,1,320,20000,0,3.0,1.0,4.0
+187,208,Çağlayan,16000.0,55.0,50.0,1+1,13,Garden Floor,4.0,Air Conditioner,1.0,1,1,Open Parking Lot,0,1,1000,16000,0,1.0,1.0,2.0
+188,209,Soğuksu,39000.0,300.0,270.0,5+1,13,13,13.0,Combi Boiler (Natural Gas),2.0,1,1,Open Parking Lot,1,1,400,0,0,5.0,1.0,6.0
+189,210,Güzeloba,20000.0,160.0,155.0,3+1,8,4,8.0,Air Conditioner,1.0,1,1,Open Parking Lot,0,1,1000,20000,1,3.0,1.0,4.0
+190,211,Fener,107000.0,230.0,200.0,4+1,13,Raised Entrance,16.0,Combi Boiler (Natural Gas),3.0,1,1,Open & Indoor Parking,0,1,2500,180000,1,4.0,1.0,5.0
+191,212,Yeşilbahçe,35000.0,145.0,135.0,3+1,13,5,8.0,Combi Boiler (Natural Gas),1.0,1,1,Open Parking Lot,1,1,1550,70000,0,3.0,1.0,4.0
+192,213,Güzeloba,45000.0,120.0,110.0,2+1,8,1,2.0,Air Conditioner,2.0,0,1,Indoor Parking,1,1,1800,80000,1,2.0,1.0,3.0
+193,214,Güzeloba,37000.0,95.0,85.0,2+1,4,3,6.0,Air Conditioner,2.0,1,1,Indoor Parking,1,1,1300,38000,0,2.0,1.0,3.0
+194,215,Güzeloba,13000.0,60.0,50.0,1+1,8,Raised Entrance,2.0,Air Conditioner,1.0,1,0,Open Parking Lot,0,0,200,15000,0,1.0,1.0,2.0
+195,216,Kızılarık,15000.0,135.0,120.0,3+1,4,1,5.0,Air Conditioner,1.0,0,1,None,0,0,0,15000,1,3.0,1.0,4.0
+196,217,Güzeloba,30000.0,85.0,70.0,2+1,18,Ground Floor,1.0,Air Conditioner,1.0,0,1,Open Parking Lot,1,1,1000,34000,1,2.0,1.0,3.0
+197,218,Üçgen,17000.0,110.0,100.0,2+1,3,4,7.0,None,1.0,1,1,Open & Indoor Parking,0,0,0,0,0,2.0,1.0,3.0
+198,219,Fener,25000.0,90.0,75.0,2+1,23,Garden Floor,15.0,Floor Heating Boiler,1.0,1,1,Indoor Parking,1,1,1250,25000,0,2.0,1.0,3.0
+199,220,Dutlubahçe,15000.0,100.0,90.0,2+1,8,Raised Entrance,4.0,Air Conditioner,1.0,1,1,Open Parking Lot,1,1,400,15000,1,2.0,1.0,3.0
+200,221,Yüksekalan,19000.0,75.0,65.0,2+1,1,Ground Floor,3.0,Combi Boiler (Natural Gas),1.0,0,0,Indoor Parking,1,0,250,0,0,2.0,1.0,3.0
+201,222,Çağlayan,27000.0,320.0,290.0,4+2,18,6,6.0,Air Conditioner,3.0,1,1,Open Parking Lot,0,1,0,30000,0,4.0,2.0,6.0
+202,223,Cumhuriyet,11000.0,95.0,90.0,2+1,18,Raised Entrance,4.0,Air Conditioner,1.0,1,0,Open Parking Lot,0,0,100,22000,0,2.0,1.0,3.0
+203,224,Meltem,32000.0,125.0,120.0,3+1,18,1,6.0,Combi Boiler (Natural Gas),2.0,1,1,Open Parking Lot,1,1,0,27000,0,3.0,1.0,4.0
+204,225,Güzeloba,25000.0,150.0,130.0,3+1,13,3,7.0,Combi Boiler (Natural Gas),2.0,1,1,Open Parking Lot,0,0,600,25000,0,3.0,1.0,4.0
+205,226,Çağlayan,22500.0,230.0,200.0,6+1,18,Garden Floor,5.0,Air Conditioner,3.0,1,1,Open & Indoor Parking,1,0,150,45000,0,6.0,1.0,7.0
+206,227,Sinan,16500.0,55.0,45.0,1+1,0,4,5.0,Combi Boiler (Natural Gas),1.0,1,1,Open Parking Lot,0,0,0,16500,0,1.0,1.0,2.0
+207,228,Yeşilbahçe,28500.0,160.0,140.0,3+1,18,1,4.0,Combi Boiler (Natural Gas),1.0,1,0,Open Parking Lot,1,0,100,40000,0,3.0,1.0,4.0
+208,229,Güzeloba,20000.0,150.0,125.0,3+1,18,12,12.0,Air Conditioner,1.0,1,1,Open & Indoor Parking,1,0,500,60000,0,3.0,1.0,4.0
+209,230,Şirinyalı,25000.0,170.0,160.0,3+1,23,3,4.0,Air Conditioner,1.0,1,0,Open Parking Lot,0,0,200,25000,0,3.0,1.0,4.0
+210,231,Güzeloba,20000.0,55.0,50.0,1+1,8,Garden Floor,3.0,Combi Boiler (Natural Gas),1.0,1,1,Indoor Parking,1,0,0,18000,0,1.0,1.0,2.0
+211,232,Gebizli,20000.0,149.0,130.0,3+1,4,4,6.0,Air Conditioner,2.0,1,1,Indoor Parking,0,1,2600,0,0,3.0,1.0,4.0
+212,233,Cumhuriyet,14500.0,125.0,115.0,3+1,23,4,4.0,Air Conditioner,1.0,1,0,Open Parking Lot,0,0,50,5000,0,3.0,1.0,4.0
+213,234,Fener,36000.0,270.0,240.0,6+1,23,11,11.0,Air Conditioner,2.0,1,1,Open Parking Lot,0,0,500,34000,0,6.0,1.0,7.0
+214,235,Demircikara,28000.0,170.0,155.0,3+1,18,6,9.0,Combi Boiler (Natural Gas),2.0,1,1,Open Parking Lot,0,0,350,28000,0,3.0,1.0,4.0
+215,236,Kızıltoprak,17000.0,90.0,85.0,2+1,8,1,4.0,None,1.0,1,1,Open Parking Lot,0,0,350,17250,0,2.0,1.0,3.0
+216,237,Üçgen,15000.0,95.0,90.0,2+1,28,6,6.0,Air Conditioner,1.0,1,1,None,0,0,0,15000,0,2.0,1.0,3.0
+217,238,Doğuyaka,21000.0,140.0,130.0,3+1,8,1,4.0,Combi Boiler (Natural Gas),2.0,1,1,Indoor Parking,0,0,300,21000,0,3.0,1.0,4.0
+218,239,Meydankavağı,40000.0,220.0,200.0,3+1,8,2,3.0,Combi Boiler (Natural Gas),2.0,1,1,Indoor Parking,0,1,1500,40000,0,3.0,1.0,4.0
+219,240,Gençlik,25000.0,95.0,90.0,1+1,28,1,3.0,Air Conditioner,1.0,1,0,None,1,0,0,0,0,1.0,1.0,2.0
+220,241,Kızılarık,17500.0,145.0,140.0,3+1,13,3,7.0,None,1.0,1,1,Open Parking Lot,0,1,450,17500,0,3.0,1.0,4.0
+221,242,Güzeloba,24000.0,105.0,100.0,2+1,23,4,13.0,Combi Boiler (Natural Gas),1.0,1,0,None,0,1,0,0,0,2.0,1.0,3.0
+222,243,Gebizli,12000.0,75.0,70.0,2+1,8,Raised Entrance,4.0,Air Conditioner,1.0,1,1,Indoor Parking,0,1,0,30000,0,2.0,1.0,3.0
+223,245,Bayındır,25000.0,140.0,130.0,3+1,18,6,7.0,Combi Boiler (Natural Gas),1.0,1,1,Open Parking Lot,1,0,200,25000,0,3.0,1.0,4.0
+224,246,Yüksekalan,22000.0,140.0,135.0,3+1,28,2,6.0,Air Conditioner,1.0,1,1,Open Parking Lot,1,0,0,22000,0,3.0,1.0,4.0
+225,247,Bayındır,25000.0,130.0,125.0,3+1,18,2,4.0,Combi Boiler (Natural Gas),1.0,1,1,Open Parking Lot,0,0,250,25000,0,3.0,1.0,4.0
+226,248,Etiler,12750.0,90.0,85.0,2+1,8,Ground Floor,4.0,Air Conditioner,1.0,0,0,Open Parking Lot,1,0,0,0,0,2.0,1.0,3.0
+227,249,Konuksever,10750.0,95.0,85.0,2+1,13,Raised Entrance,3.0,Air Conditioner,1.0,1,1,Open Parking Lot,0,0,150,10750,0,2.0,1.0,3.0
+228,250,Soğuksu,20000.0,145.0,140.0,3+1,18,1,5.0,Air Conditioner,1.0,1,0,Open Parking Lot,0,0,0,0,0,3.0,1.0,4.0
+229,251,Sedir,13000.0,95.0,90.0,2+1,18,3,4.0,Air Conditioner,1.0,1,0,Open Parking Lot,0,0,0,13000,0,2.0,1.0,3.0
+230,252,Meydankavağı,27000.0,150.0,135.0,3+1,13,3,8.0,Combi Boiler (Natural Gas),2.0,1,1,Open Parking Lot,0,1,1000,27000,0,3.0,1.0,4.0
+231,253,Güzeloba,27000.0,115.0,100.0,2+1,13,8,8.0,Air Conditioner,1.0,1,1,Open Parking Lot,1,1,250,30000,0,2.0,1.0,3.0
+232,254,Kızıltoprak,30000.0,90.0,75.0,1+1,0,Raised Entrance,6.0,Air Conditioner,1.0,1,1,Indoor Parking,1,0,1500,60000,0,1.0,1.0,2.0
+233,255,Tahılpazarı,20000.0,80.0,70.0,2+1,28,3,4.0,None,1.0,1,0,Open Parking Lot,1,0,0,20000,1,2.0,1.0,3.0
+234,256,Fener,13000.0,60.0,55.0,1+1,13,Garden Floor,3.0,Air Conditioner,1.0,1,0,None,0,0,0,13000,0,1.0,1.0,2.0
+235,257,Doğuyaka,23000.0,100.0,90.0,2+1,4,3,4.0,Air Conditioner,2.0,1,1,Open Parking Lot,0,0,800,23000,0,2.0,1.0,3.0
+236,258,Güzelbağ,20000.0,110.0,90.0,2+1,8,Ground Floor,3.0,Air Conditioner,1.0,1,0,Open Parking Lot,1,0,75,0,1,2.0,1.0,3.0
+237,259,Güzeloba,17500.0,55.0,50.0,1+1,1,Ground Floor,2.0,Air Conditioner,1.0,1,0,Open Parking Lot,1,1,0,0,0,1.0,1.0,2.0
+238,260,Güzeloba,18000.0,65.0,60.0,1+1,8,2,2.0,Air Conditioner,1.0,1,1,Open Parking Lot,1,1,250,18000,0,1.0,1.0,2.0
+239,261,Bayındır,15000.0,90.0,80.0,1+1,18,7,7.0,Air Conditioner,1.0,1,1,Open Parking Lot,0,0,0,0,0,1.0,1.0,2.0
+240,262,Güzeloba,19000.0,60.0,50.0,1+1,28,Garden Floor,1.0,Air Conditioner,1.0,1,0,Open & Indoor Parking,0,1,3990,20000,0,1.0,1.0,2.0
+241,263,Yenigün,12500.0,110.0,100.0,2+1,18,1,4.0,Air Conditioner,1.0,1,0,None,0,0,0,24000,1,2.0,1.0,3.0
+242,264,Konuksever,11000.0,60.0,50.0,1+0,13,Ground Floor,5.0,Air Conditioner,1.0,0,1,Open Parking Lot,1,0,0,0,0,1.0,0.0,1.0
+243,265,Kızılarık,11995.0,90.0,75.0,2+1,4,Raised Entrance,4.0,Combi Boiler (Natural Gas),1.0,1,1,Open Parking Lot,0,1,300,12000,0,2.0,1.0,3.0
+244,266,Gençlik,60000.0,220.0,190.0,3+1,23,2,13.0,Combi Boiler (Natural Gas),3.0,1,1,Open & Indoor Parking,1,1,1600,120000,0,3.0,1.0,4.0
+245,267,Haşimişcan,25000.0,100.0,90.0,3+1,32,4,6.0,Air Conditioner,1.0,1,1,None,1,0,150,40000,0,3.0,1.0,4.0
+246,268,Üçgen,15000.0,45.0,35.0,1+1,0,Ground Floor,6.0,Combi Boiler (Natural Gas),1.0,0,1,Indoor Parking,0,0,0,15000,1,1.0,1.0,2.0
+247,269,Güzeloluk,55000.0,200.0,185.0,4+1,8,1,7.0,Combi Boiler (Natural Gas),2.0,1,1,Indoor Parking,0,1,0,0,0,4.0,1.0,5.0
+248,270,Yüksekalan,15000.0,80.0,65.0,2+1,18,2,2.0,Air Conditioner,1.0,1,0,Open Parking Lot,1,0,100,16000,0,2.0,1.0,3.0
+249,272,Deniz,18000.0,90.0,85.0,2+1,28,Ground Floor,4.0,Air Conditioner,1.0,1,0,None,1,0,70,18000,0,2.0,1.0,3.0
+250,273,Gençlik,20000.0,150.0,140.0,3+1,32,2,6.0,Air Conditioner,1.0,1,1,Open Parking Lot,0,0,450,20000,0,3.0,1.0,4.0
+251,274,Gençlik,40000.0,170.0,150.0,3+1,23,1,6.0,Air Conditioner,1.0,1,1,None,0,1,0,40000,0,3.0,1.0,4.0
+252,275,Deniz,35000.0,170.0,160.0,3+1,0,3,5.0,Combi Boiler (Natural Gas),2.0,1,1,Indoor Parking,0,1,1200,35000,0,3.0,1.0,4.0
+253,276,Güzeloba,23000.0,165.0,150.0,3+1,23,5,10.0,Air Conditioner,1.0,1,1,Open Parking Lot,0,1,650,30000,0,3.0,1.0,4.0
+254,277,Gençlik,22000.0,110.0,100.0,2+1,32,1,5.0,Air Conditioner,1.0,1,1,Open Parking Lot,1,0,0,44000,0,2.0,1.0,3.0
+255,278,Kızılarık,15500.0,100.0,90.0,2+1,4,4,7.0,Air Conditioner,1.0,1,1,Indoor Parking,0,0,0,0,0,2.0,1.0,3.0
+256,279,Dutlubahçe,16000.0,150.0,140.0,3+1,18,2,4.0,Air Conditioner,1.0,1,0,Open Parking Lot,0,0,100,16000,0,3.0,1.0,4.0
+257,280,Güzeloba,40000.0,155.0,140.0,3+1,23,4,11.0,Air Conditioner,1.0,1,1,Open Parking Lot,0,0,250,0,0,3.0,1.0,4.0
+258,281,Yeşilbahçe,30000.0,180.0,170.0,4+1,18,1,10.0,Combi Boiler (Natural Gas),2.0,1,1,Open Parking Lot,0,1,0,0,0,4.0,1.0,5.0
+259,282,Güzeloba,15000.0,55.0,45.0,1+1,2,Raised Entrance,1.0,Air Conditioner,1.0,1,0,Open Parking Lot,1,0,250,15000,0,1.0,1.0,2.0
+260,283,Konuksever,17000.0,125.0,120.0,3+1,18,5,10.0,Air Conditioner,1.0,1,1,Open Parking Lot,0,1,50,17000,1,3.0,1.0,4.0
+261,284,Çaybaşı,24000.0,170.0,140.0,3+1,23,6,7.0,Air Conditioner,2.0,0,1,Open Parking Lot,1,0,200,24000,1,3.0,1.0,4.0
+262,285,Kızılarık,13999.0,90.0,85.0,2+1,4,2,4.0,Air Conditioner,2.0,1,1,Open Parking Lot,1,0,0,14000,0,2.0,1.0,3.0
+263,286,Güzeloba,30000.0,165.0,145.0,3+1,18,6,8.0,Air Conditioner,2.0,1,1,Open Parking Lot,1,1,800,30000,0,3.0,1.0,4.0
+264,287,Meydankavağı,23000.0,130.0,120.0,3+1,13,1,3.0,Combi Boiler (Natural Gas),1.0,1,0,Open Parking Lot,0,0,0,0,0,3.0,1.0,4.0
+265,289,Kızılarık,12000.0,130.0,120.0,2+1,13,3,4.0,Air Conditioner,1.0,1,1,Open Parking Lot,0,0,0,0,0,2.0,1.0,3.0
+266,290,Yıldız,16000.0,110.0,100.0,2+1,23,1,6.0,Air Conditioner,1.0,1,1,Open Parking Lot,0,0,200,18000,0,2.0,1.0,3.0
+267,291,Güzeloba,38500.0,65.0,55.0,2+1,1,Garden Floor,3.0,Air Conditioner,1.0,1,0,Open Parking Lot,1,1,0,0,0,2.0,1.0,3.0
+268,292,Güzeloba,22500.0,110.0,90.0,2+1,2,1,2.0,Combi Boiler (Natural Gas),2.0,1,0,Open Parking Lot,1,0,0,45000,0,2.0,1.0,3.0
+269,293,Güzeloba,19000.0,120.0,105.0,3+1,13,2,2.0,Air Conditioner,1.0,1,0,None,0,0,200,19000,0,3.0,1.0,4.0
+270,294,Dutlubahçe,18000.0,135.0,120.0,3+1,13,1,3.0,Air Conditioner,1.0,1,1,Open Parking Lot,0,0,0,0,1,3.0,1.0,4.0
+271,295,Güzeloba,27000.0,100.0,85.0,2+1,13,1,3.0,Combi Boiler (Natural Gas),1.0,1,0,Open Parking Lot,1,1,0,50000,1,2.0,1.0,3.0
+272,296,Meydankavağı,50000.0,230.0,178.0,4+1,8,2,5.0,Central Heating (With Metering),2.0,1,1,Open Parking Lot,1,1,3000,100000,0,4.0,1.0,5.0
+273,297,Güzeloba,120000.0,300.0,240.0,4+1,18,2,3.0,Combi Boiler (Natural Gas),2.0,1,0,Open Parking Lot,1,1,950,0,0,4.0,1.0,5.0
+274,298,Üçgen,11500.0,125.0,115.0,2+1,18,Ground Floor,4.0,Air Conditioner,2.0,1,0,None,0,0,100,11500,0,2.0,1.0,3.0
+275,299,Bayındır,35000.0,135.0,120.0,3+1,13,4,7.0,Air Conditioner,2.0,1,1,Open Parking Lot,1,0,200,35000,0,3.0,1.0,4.0
+276,301,Fener,55000.0,155.0,145.0,3+1,18,8,8.0,Central Heating (With Metering),1.0,1,1,Open Parking Lot,0,1,3500,55000,0,3.0,1.0,4.0
+277,303,Güzeloba,17000.0,60.0,55.0,1+1,2,1,2.0,Air Conditioner,1.0,1,0,Open Parking Lot,1,0,850,30000,0,1.0,1.0,2.0
+278,304,Yeşildere,18500.0,120.0,110.0,2+1,1,3,4.0,Air Conditioner,1.0,1,1,Open Parking Lot,1,0,100,19000,0,2.0,1.0,3.0
+279,305,Şirinyalı,36000.0,165.0,150.0,3+1,18,13,13.0,Combi Boiler (Natural Gas),2.0,1,1,Open Parking Lot,1,0,1000,0,0,3.0,1.0,4.0
+280,306,Kızılarık,12000.0,95.0,85.0,2+1,4,2,4.0,None,1.0,1,1,Open Parking Lot,0,0,0,12000,0,2.0,1.0,3.0
+281,307,Çağlayan,22000.0,160.0,150.0,3+1,13,2,9.0,Air Conditioner,2.0,1,1,Open Parking Lot,1,1,0,22000,0,3.0,1.0,4.0
+282,308,Güzeloba,25000.0,130.0,125.0,3+1,4,3,5.0,Combi Boiler (Natural Gas),1.0,1,1,Open Parking Lot,0,0,0,25000,0,3.0,1.0,4.0
+283,309,Elmalı,22000.0,88.0,85.0,2+1,28,3,4.0,Air Conditioner,1.0,1,1,None,0,0,100,21000,0,2.0,1.0,3.0
+284,310,Çağlayan,30000.0,100.0,95.0,2+1,23,9,12.0,Air Conditioner,1.0,1,1,Open Parking Lot,1,1,500,0,0,2.0,1.0,3.0
+285,311,Kışla,17800.0,50.0,45.0,1+1,3,1,4.0,Combi Boiler (Natural Gas),1.0,1,1,None,1,0,0,0,0,1.0,1.0,2.0
+286,312,Dutlubahçe,12000.0,80.0,70.0,2+1,8,Ground Floor,4.0,None,1.0,1,0,Open Parking Lot,0,0,0,0,0,2.0,1.0,3.0
+287,313,Altındağ,20000.0,190.0,180.0,3+1,18,2,5.0,Air Conditioner,1.0,1,1,None,1,0,0,0,0,3.0,1.0,4.0
+288,314,Ermenek,45000.0,210.0,160.0,4+2,18,2,2.0,Air Conditioner,3.0,1,0,Open Parking Lot,0,0,0,45000,0,4.0,2.0,6.0
+289,315,Gençlik,15000.0,130.0,120.0,3+1,32,2,5.0,Air Conditioner,1.0,1,0,None,0,0,100,15000,0,3.0,1.0,4.0
+290,316,Şirinyalı,25000.0,95.0,85.0,2+1,18,9,12.0,Air Conditioner,1.0,1,1,Open Parking Lot,1,1,400,25000,0,2.0,1.0,3.0
+291,317,Ermenek,25000.0,100.0,95.0,2+1,1,1,3.0,Air Conditioner,2.0,1,0,None,1,0,0,0,0,2.0,1.0,3.0
+292,318,Gençlik,70000.0,350.0,280.0,4+2,18,5,5.0,Combi Boiler (Natural Gas),3.0,1,1,Open Parking Lot,0,0,1100,70000,0,4.0,2.0,6.0
+293,319,Meydankavağı,40000.0,220.0,200.0,3+1,8,1,3.0,Combi Boiler (Natural Gas),2.0,1,1,Indoor Parking,0,1,1500,40000,0,3.0,1.0,4.0
+294,320,Soğuksu,15000.0,110.0,100.0,2+1,13,Ground Floor,7.0,None,1.0,1,1,Open Parking Lot,0,0,100,16000,0,2.0,1.0,3.0
+295,321,Zerdalilik,20000.0,145.0,135.0,3+1,28,2,4.0,None,1.0,1,0,Open Parking Lot,0,0,100,20000,0,3.0,1.0,4.0
+296,322,Güzeloba,25000.0,200.0,180.0,5+1,8,2,3.0,Air Conditioner,2.0,1,0,Open Parking Lot,0,0,0,0,0,5.0,1.0,6.0
+297,323,Meydankavağı,25000.0,155.0,150.0,3+1,18,3,9.0,Air Conditioner,1.0,1,1,Open Parking Lot,0,1,750,25000,0,3.0,1.0,4.0
+298,324,Sinan,15000.0,140.0,120.0,2+1,23,2,4.0,None,1.0,1,0,Open Parking Lot,0,0,250,30000,0,2.0,1.0,3.0
+299,325,Yenigün,25000.0,180.0,160.0,6+1,18,4,4.0,Air Conditioner,2.0,1,1,Open Parking Lot,1,0,150,75000,1,6.0,1.0,7.0
+300,326,Muratpaşa,15000.0,120.0,115.0,3+1,13,2,7.0,Combi Boiler (Natural Gas),1.0,1,1,Open Parking Lot,0,0,200,15000,0,3.0,1.0,4.0
+301,327,Kışla,13000.0,75.0,70.0,1+1,8,1,3.0,Air Conditioner,1.0,0,0,None,1,0,200,5000,1,1.0,1.0,2.0
+302,328,Konuksever,15750.0,165.0,155.0,3+1,13,1,3.0,Air Conditioner,1.0,1,1,Open Parking Lot,0,0,150,15750,0,3.0,1.0,4.0
+303,329,Bahçelievler,61000.0,330.0,280.0,4+1,13,7,7.0,Combi Boiler (Natural Gas),2.0,1,1,Open Parking Lot,0,0,500,0,0,4.0,1.0,5.0
+304,332,Sedir,18000.0,95.0,90.0,2+1,13,4,4.0,Air Conditioner,1.0,1,0,Open Parking Lot,0,0,0,18000,0,2.0,1.0,3.0
+305,333,Çağlayan,28000.0,110.0,100.0,2+1,13,1,4.0,Air Conditioner,1.0,1,1,Open Parking Lot,1,0,450,0,0,2.0,1.0,3.0
+306,334,Güzeloba,31000.0,180.0,150.0,3+1,8,Attic,2.0,Air Conditioner,2.0,1,0,Open Parking Lot,0,0,0,0,0,3.0,1.0,4.0
+307,335,Bahçelievler,19500.0,135.0,125.0,2+1,28,1,4.0,None,1.0,1,0,Open Parking Lot,0,0,0,19500,0,2.0,1.0,3.0
+308,336,Meydankavağı,29250.0,196.0,174.0,3+1,13,7,7.0,Air Conditioner,2.0,1,1,Open Parking Lot,1,0,0,0,0,3.0,1.0,4.0
+309,337,Kızılarık,18000.0,90.0,80.0,2+1,8,1,4.0,Air Conditioner,1.0,1,1,Open Parking Lot,0,0,0,18000,0,2.0,1.0,3.0
+310,338,Güzeloba,30000.0,200.0,170.0,3+1,28,2,2.0,Air Conditioner,1.0,1,0,Open Parking Lot,0,1,1400,30000,0,3.0,1.0,4.0
+311,339,Konuksever,15000.0,120.0,110.0,2+1,13,1,3.0,Air Conditioner,1.0,1,0,Open Parking Lot,0,0,150,15000,0,2.0,1.0,3.0
+312,341,Çağlayan,25000.0,135.0,130.0,3+1,13,2,4.0,Combi Boiler (Natural Gas),1.0,1,1,Open Parking Lot,0,0,200,25000,0,3.0,1.0,4.0
+313,342,Gebizli,20000.0,155.0,145.0,3+1,8,4,4.0,Air Conditioner,1.0,1,1,Open Parking Lot,0,0,200,40000,0,3.0,1.0,4.0
+314,343,Şirinyalı,32000.0,120.0,110.0,2+1,8,3,5.0,Combi Boiler (Natural Gas),2.0,1,1,Open Parking Lot,1,0,500,70000,0,2.0,1.0,3.0
+315,344,Gebizli,10500.0,50.0,40.0,1+1,23,Raised Entrance,11.0,Air Conditioner,1.0,0,1,Open Parking Lot,0,0,0,0,0,1.0,1.0,2.0
+316,345,Çağlayan,20000.0,150.0,135.0,2+1,18,Garden Floor,9.0,Combi Boiler (Natural Gas),1.0,1,1,Open Parking Lot,1,1,1300,0,0,2.0,1.0,3.0
+317,346,Kızıltoprak,20000.0,150.0,140.0,3+1,8,2,4.0,Air Conditioner,1.0,1,1,Open Parking Lot,0,0,0,19500,0,3.0,1.0,4.0
+318,347,Sedir,14000.0,100.0,90.0,2+1,3,4,5.0,Air Conditioner,1.0,1,1,Open Parking Lot,0,0,100,14000,1,2.0,1.0,3.0
+319,348,Varlık,25000.0,107.0,102.0,3+1,3,3,6.0,Combi Boiler (Natural Gas),1.0,1,1,Open Parking Lot,1,0,200,0,0,3.0,1.0,4.0
+320,349,Şirinyalı,40000.0,180.0,170.0,3+1,13,1,2.0,Combi Boiler (Natural Gas),1.0,1,0,None,0,0,200,0,0,3.0,1.0,4.0
+321,350,Çaybaşı,22500.0,85.0,80.0,2+1,8,3,5.0,Air Conditioner,1.0,0,1,Open Parking Lot,1,0,0,0,0,2.0,1.0,3.0
+322,352,Gençlik,14000.0,120.0,110.0,3+1,32,4,4.0,Air Conditioner,1.0,1,0,Open & Indoor Parking,0,0,0,0,1,3.0,1.0,4.0
+323,353,Güzeloba,26000.0,90.0,82.0,2+1,8,1,2.0,Air Conditioner,1.0,1,0,Open Parking Lot,1,0,0,0,0,2.0,1.0,3.0
+324,354,Meydankavağı,16000.0,120.0,110.0,2+1,18,1,4.0,Air Conditioner,1.0,1,1,None,0,0,0,15000,0,2.0,1.0,3.0
+325,355,Yeşilbahçe,15000.0,168.0,145.0,1+1,18,6,6.0,Combi Boiler (Natural Gas),1.0,1,1,Open Parking Lot,0,1,350,17000,0,1.0,1.0,2.0
+326,356,Güzeloba,30000.0,95.0,85.0,2+1,13,2,7.0,Combi Boiler (Natural Gas),1.0,1,1,Open Parking Lot,1,0,800,0,0,2.0,1.0,3.0
+327,357,Güzeloba,20000.0,95.0,85.0,2+1,8,1,2.0,None,2.0,1,0,None,0,0,1000,20000,0,2.0,1.0,3.0
+328,358,Bahçelievler,36000.0,200.0,180.0,3+1,18,5,7.0,Floor Heating Boiler,1.0,1,1,Open Parking Lot,1,0,600,40000,1,3.0,1.0,4.0
+329,359,Çağlayan,35000.0,120.0,110.0,4+1,8,Raised Entrance,2.0,Air Conditioner,1.0,1,0,Open Parking Lot,1,0,0,0,0,4.0,1.0,5.0
+330,360,Soğuksu,14000.0,115.0,110.0,2+1,23,4,4.0,Fan Coil Unit,1.0,1,0,Open Parking Lot,0,0,0,14000,0,2.0,1.0,3.0
+331,361,Şirinyalı,30000.0,230.0,210.0,5+1,23,12,13.0,Air Conditioner,2.0,1,1,Open Parking Lot,0,1,0,0,0,5.0,1.0,6.0
+332,363,Güzeloba,25000.0,100.0,90.0,2+1,23,2,2.0,Air Conditioner,1.0,1,0,Open Parking Lot,1,0,100,50000,0,2.0,1.0,3.0
+333,364,Yenigün,16000.0,135.0,110.0,3+1,18,3,3.0,Air Conditioner,1.0,1,0,Open Parking Lot,0,0,0,0,0,3.0,1.0,4.0
+334,365,Kışla,22000.0,200.0,180.0,3+1,32,2,2.0,Air Conditioner,1.0,1,0,None,0,0,50,20000,0,3.0,1.0,4.0
+335,366,Güzeloba,30000.0,170.0,150.0,3+1,13,6,8.0,Air Conditioner,1.0,1,1,Open & Indoor Parking,0,1,1000,32500,0,3.0,1.0,4.0
+336,367,Yenigün,15500.0,145.0,140.0,3+1,13,2,4.0,Air Conditioner,1.0,1,0,Open Parking Lot,0,0,0,15500,0,3.0,1.0,4.0
+337,368,Fener,30000.0,160.0,145.0,3+1,18,3,10.0,Air Conditioner,1.0,1,1,Open Parking Lot,0,0,1000,50000,0,3.0,1.0,4.0
+338,369,Kızılsaray,14000.0,120.0,110.0,2+1,23,4,6.0,Air Conditioner,1.0,1,1,None,0,0,0,14000,0,2.0,1.0,3.0
+339,370,Bayındır,15000.0,145.0,130.0,3+1,23,3,4.0,None,1.0,1,0,Open Parking Lot,0,0,100,15000,0,3.0,1.0,4.0
+340,371,Altındağ,12000.0,120.0,100.0,2+1,13,Raised Entrance,4.0,None,1.0,1,1,Open Parking Lot,0,0,100,12000,0,2.0,1.0,3.0
+341,374,Deniz,23000.0,120.0,110.0,2+1,1,Ground Floor,5.0,Air Conditioner,1.0,1,1,Open Parking Lot,1,0,0,46000,0,2.0,1.0,3.0
+342,376,Üçgen,12000.0,90.0,85.0,2+1,23,1,3.0,Air Conditioner,1.0,1,0,None,1,0,50,15000,0,2.0,1.0,3.0
+343,377,Gençlik,16000.0,140.0,120.0,3+1,32,2,5.0,Stove,1.0,1,0,None,0,0,0,15000,0,3.0,1.0,4.0
+344,378,Güzeloba,25000.0,50.0,45.0,1+1,1,1,3.0,Air Conditioner,1.0,1,1,None,1,0,0,25000,0,1.0,1.0,2.0
+345,379,Etiler,13000.0,105.0,95.0,2+1,18,3,3.0,None,1.0,1,0,Open Parking Lot,0,0,0,13000,0,2.0,1.0,3.0
+346,380,Bayındır,25000.0,150.0,145.0,3+1,18,6,7.0,Air Conditioner,1.0,1,1,Open Parking Lot,1,0,250,25000,0,3.0,1.0,4.0
+347,381,Meydankavağı,26500.0,200.0,185.0,3+1,13,6,9.0,Air Conditioner,2.0,1,1,Open Parking Lot,0,0,0,0,0,3.0,1.0,4.0
+348,382,Kızıltoprak,15000.0,95.0,80.0,2+1,8,2,5.0,Air Conditioner,1.0,1,1,Open Parking Lot,0,0,0,15000,0,2.0,1.0,3.0
+349,383,Çağlayan,23000.0,250.0,240.0,5+1,13,4,4.0,Air Conditioner,2.0,1,1,Open Parking Lot,0,0,0,0,0,5.0,1.0,6.0
+350,384,Fener,40000.0,165.0,145.0,3+1,18,2,11.0,Combi Boiler (Natural Gas),1.0,1,1,Open Parking Lot,1,1,0,0,0,3.0,1.0,4.0
+351,386,Güzeloba,22500.0,55.0,50.0,1+1,8,Ground Floor,4.0,Air Conditioner,1.0,0,1,Indoor Parking,1,0,1950,22500,0,1.0,1.0,2.0
+352,387,Kızılarık,12500.0,85.0,75.0,2+1,8,Raised Entrance,4.0,Air Conditioner,1.0,0,1,Indoor Parking,0,1,200,12500,0,2.0,1.0,3.0
+353,388,Fener,50000.0,150.0,130.0,3+1,8,Garden Floor,8.0,Underfloor Heating,2.0,1,1,Indoor Parking,0,1,2500,0,1,3.0,1.0,4.0
+354,390,Deniz,25000.0,75.0,65.0,2+1,4,Ground Floor,4.0,Combi Boiler (Natural Gas),1.0,1,1,Open Parking Lot,1,0,150,50000,0,2.0,1.0,3.0
+355,391,Şirinyalı,26000.0,120.0,100.0,3+1,23,1,4.0,Air Conditioner,1.0,1,1,Open Parking Lot,0,0,0,50000,0,3.0,1.0,4.0
+356,393,Bayındır,18000.0,100.0,90.0,2+1,28,4,5.0,Air Conditioner,1.0,1,0,Open Parking Lot,1,0,50,18000,1,2.0,1.0,3.0
+357,394,Konuksever,11000.0,90.0,85.0,2+1,13,1,4.0,None,1.0,1,0,Open Parking Lot,0,0,100,11000,0,2.0,1.0,3.0
+358,395,Çağlayan,28000.0,120.0,110.0,2+1,8,1,4.0,Air Conditioner,1.0,1,1,Open Parking Lot,1,0,450,0,0,2.0,1.0,3.0
+359,396,Güzeloba,18000.0,55.0,50.0,1+1,8,Ground Floor,2.0,Air Conditioner,1.0,1,1,Open Parking Lot,0,0,1000,18000,0,1.0,1.0,2.0
+360,397,Kızılarık,20000.0,140.0,120.0,3+1,8,2,5.0,Combi Boiler (Natural Gas),1.0,1,1,Open Parking Lot,0,0,250,20000,1,3.0,1.0,4.0
+361,398,Fener,28000.0,170.0,160.0,3+1,23,2,9.0,Air Conditioner,1.0,1,1,Open Parking Lot,0,1,2300,30000,0,3.0,1.0,4.0
+362,399,Kışla,14000.0,80.0,70.0,2+1,23,1,3.0,Air Conditioner,1.0,1,0,Open Parking Lot,0,0,0,0,0,2.0,1.0,3.0
+363,400,Güvenlik,14250.0,65.0,60.0,1+1,8,1,6.0,Combi Boiler (Natural Gas),1.0,0,0,None,1,0,0,0,0,1.0,1.0,2.0
+364,401,Balbey,14500.0,65.0,55.0,1+1,23,3,4.0,Air Conditioner,1.0,0,1,None,1,0,150,14500,0,1.0,1.0,2.0
+365,403,Deniz,35000.0,170.0,160.0,3+1,0,3,5.0,Combi Boiler (Natural Gas),2.0,1,1,Indoor Parking,0,1,1200,35000,0,3.0,1.0,4.0
+366,405,Güvenlik,12500.0,110.0,100.0,2+1,28,2,3.0,Air Conditioner,1.0,1,0,Open Parking Lot,0,0,100,12500,0,2.0,1.0,3.0
+367,407,Şirinyalı,23000.0,165.0,160.0,3+1,13,1,9.0,None,2.0,1,1,Open Parking Lot,0,1,2000,23000,0,3.0,1.0,4.0
+368,408,Deniz,25250.0,85.0,80.0,2+1,32,2,6.0,Air Conditioner,1.0,1,1,None,1,0,0,0,0,2.0,1.0,3.0
+369,409,Güzeloba,17000.0,120.0,100.0,2+1,13,5,7.0,Air Conditioner,1.0,1,1,Open Parking Lot,0,1,0,15000,0,2.0,1.0,3.0
+370,410,Ermenek,17800.0,60.0,55.0,1+1,13,Ground Floor,4.0,Combi Boiler (Natural Gas),1.0,1,1,None,1,0,0,0,0,1.0,1.0,2.0
+371,411,Güzeloba,15000.0,85.0,80.0,2+1,8,1,2.0,Air Conditioner,1.0,1,0,None,0,0,100,15000,0,2.0,1.0,3.0
+372,412,Güzeloba,22500.0,85.0,75.0,2+1,2,Ground Floor,2.0,Combi Boiler (Natural Gas),1.0,1,0,None,0,0,700,30000,1,2.0,1.0,3.0
+373,413,Muratpaşa,20000.0,135.0,115.0,3+1,8,2,4.0,Air Conditioner,2.0,1,1,Open Parking Lot,0,0,200,20000,0,3.0,1.0,4.0
+374,414,Demircikara,16000.0,130.0,110.0,3+1,23,1,4.0,Air Conditioner,1.0,1,0,Open Parking Lot,0,0,100,17000,0,3.0,1.0,4.0
+375,415,Güzeloba,25000.0,130.0,120.0,3+1,13,3,5.0,Combi Boiler (Natural Gas),1.0,1,1,Open Parking Lot,0,0,600,25000,0,3.0,1.0,4.0
+376,416,Güvenlik,14000.0,125.0,110.0,2+1,18,3,3.0,None,2.0,1,0,None,0,0,0,0,0,2.0,1.0,3.0
+377,417,Haşimişcan,85250.0,105.0,100.0,2+1,23,7,7.0,Air Conditioner,1.0,1,1,Open Parking Lot,1,0,0,0,0,2.0,1.0,3.0
+378,418,Kızıltoprak,19500.0,110.0,90.0,3+1,8,Ground Floor,4.0,Combi Boiler (Natural Gas),1.0,1,1,Open Parking Lot,1,0,0,23000,0,3.0,1.0,4.0
+379,419,Güzeloba,55000.0,110.0,100.0,2+1,0,Garden Floor,2.0,Underfloor Heating,2.0,1,1,Indoor Parking,1,1,0,100000,0,2.0,1.0,3.0
+380,420,Etiler,16000.0,75.0,70.0,2+1,0,4,4.0,Air Conditioner,1.0,1,1,Open Parking Lot,0,0,0,16000,0,2.0,1.0,3.0
+381,421,Bahçelievler,21000.0,110.0,90.0,2+1,8,Raised Entrance,5.0,Air Conditioner,2.0,1,1,Indoor Parking,1,0,200,21000,0,2.0,1.0,3.0
+382,422,Çağlayan,200000.0,150.0,130.0,2+1,8,Garden Floor,3.0,Air Conditioner,3.0,1,0,Open Parking Lot,1,0,0,38000,0,2.0,1.0,3.0
+383,423,Güzeloba,25000.0,145.0,130.0,3+1,18,6,9.0,Air Conditioner,1.0,1,1,Open Parking Lot,0,0,400,25000,0,3.0,1.0,4.0
+384,424,Güzelbağ,13000.0,180.0,160.0,4+1,13,Ground Floor,1.0,Solar Energy,2.0,1,0,Open Parking Lot,0,0,0,0,0,4.0,1.0,5.0
+385,425,Gebizli,12000.0,100.0,90.0,2+1,13,5,5.0,Air Conditioner,1.0,1,1,None,0,0,50,12000,0,2.0,1.0,3.0
+386,426,Çağlayan,200000.0,250.0,230.0,3+1,8,2,3.0,Combi Boiler (Natural Gas),2.0,1,1,Indoor Parking,1,1,0,0,0,3.0,1.0,4.0
+387,427,Güzeloba,22000.0,50.0,45.0,1+1,2,1,4.0,Air Conditioner,1.0,1,1,Indoor Parking,0,1,300,22000,0,1.0,1.0,2.0
+388,428,Çağlayan,38000.0,200.0,180.0,3+1,13,6,8.0,Combi Boiler (Natural Gas),2.0,1,1,Open Parking Lot,1,1,300,60000,0,3.0,1.0,4.0
+389,429,Bahçelievler,40000.0,240.0,220.0,4+1,1,4,4.0,Air Conditioner,3.0,1,1,Open Parking Lot,1,0,0,50000,0,4.0,1.0,5.0
+390,430,Güzeloba,17000.0,60.0,50.0,1+1,1,2,3.0,Air Conditioner,1.0,0,0,None,1,0,0,17000,0,1.0,1.0,2.0
+391,431,Fener,75000.0,170.0,160.0,3+1,18,9,10.0,Combi Boiler (Natural Gas),2.0,1,1,Open Parking Lot,0,0,850,75000,0,3.0,1.0,4.0
+392,432,Bayındır,25000.0,160.0,145.0,3+1,18,5,6.0,Combi Boiler (Natural Gas),1.0,1,1,Open Parking Lot,1,0,0,0,0,3.0,1.0,4.0
+393,433,Üçgen,16000.0,145.0,135.0,3+1,23,2,4.0,Air Conditioner,1.0,1,0,None,0,0,0,17000,0,3.0,1.0,4.0
+394,434,Güzeloba,15000.0,55.0,48.0,1+1,4,1,2.0,Air Conditioner,1.0,0,0,Open Parking Lot,1,0,0,500,0,1.0,1.0,2.0
+395,435,Güzeloba,21000.0,145.0,130.0,3+1,8,2,2.0,Air Conditioner,1.0,1,1,None,0,0,450,21000,0,3.0,1.0,4.0
+396,436,Kızılarık,30000.0,280.0,250.0,6+1,8,4,4.0,Air Conditioner,4.0,1,1,Open Parking Lot,0,0,0,30000,0,6.0,1.0,7.0
+397,437,Şirinyalı,33000.0,280.0,220.0,4+1,18,10,10.0,Air Conditioner,3.0,1,1,Open Parking Lot,1,0,0,0,0,4.0,1.0,5.0
+398,438,Güzeloba,120000.0,200.0,170.0,4+1,18,3,3.0,Combi Boiler (Natural Gas),2.0,1,0,Open Parking Lot,1,1,700,0,0,4.0,1.0,5.0
+399,439,Soğuksu,11000.0,65.0,50.0,1+1,28,4,4.0,Air Conditioner,1.0,1,0,Open Parking Lot,0,0,0,11000,0,1.0,1.0,2.0
+400,440,Fener,25000.0,95.0,90.0,2+1,8,6,10.0,Air Conditioner,1.0,1,1,Open Parking Lot,1,0,500,25000,0,2.0,1.0,3.0
+401,441,Tahılpazarı,20000.0,150.0,130.0,3+1,28,4,4.0,Air Conditioner,1.0,1,1,None,0,0,0,20000,0,3.0,1.0,4.0
+402,442,Güzeloba,16000.0,120.0,100.0,2+1,18,2,2.0,None,1.0,1,0,Open Parking Lot,0,0,0,17000,0,2.0,1.0,3.0
+403,445,Konuksever,18000.0,110.0,100.0,2+1,8,1,4.0,None,2.0,1,1,Open Parking Lot,1,0,0,0,1,2.0,1.0,3.0
+404,446,Güzeloba,15000.0,55.0,50.0,1+1,1,Garden Floor,3.0,Air Conditioner,1.0,1,1,Open Parking Lot,0,1,950,15000,0,1.0,1.0,2.0
+405,447,Çağlayan,28000.0,120.0,110.0,2+1,8,4,7.0,Air Conditioner,1.0,1,1,Open Parking Lot,1,1,1200,0,0,2.0,1.0,3.0
+406,448,Altındağ,17250.0,125.0,115.0,2+1,23,3,4.0,Air Conditioner,1.0,1,0,None,1,0,150,20000,0,2.0,1.0,3.0
+407,449,Soğuksu,15000.0,80.0,75.0,1+1,32,Ground Floor,4.0,Combi Boiler (Natural Gas),1.0,1,0,Open Parking Lot,1,0,100,15000,0,1.0,1.0,2.0
+408,450,Yüksekalan,10750.0,40.0,35.0,1+1,8,3,4.0,Air Conditioner,1.0,0,0,None,1,0,50,500,0,1.0,1.0,2.0
+409,451,Güzelbağ,10750.0,80.0,75.0,2+0,13,Attic,3.0,Air Conditioner,1.0,1,0,None,1,0,50,500,0,2.0,0.0,2.0
+410,452,Yenigöl,12500.0,100.0,90.0,2+0,13,2,4.0,Air Conditioner,1.0,1,0,None,1,0,50,500,0,2.0,0.0,2.0
+411,453,Konuksever,12000.0,100.0,90.0,2+1,13,4,4.0,None,1.0,1,0,None,0,0,0,12000,0,2.0,1.0,3.0
+412,454,Dutlubahçe,18000.0,240.0,230.0,5+1,8,3,3.0,Combi Boiler (Natural Gas),1.0,1,0,Open Parking Lot,1,0,50,18000,0,5.0,1.0,6.0
+413,455,Gebizli,15000.0,135.0,120.0,3+1,18,6,11.0,Air Conditioner,1.0,1,1,Open Parking Lot,0,1,500,25000,1,3.0,1.0,4.0
+414,456,Güzeloba,24700.0,115.0,110.0,3+1,18,4,7.0,Air Conditioner,2.0,1,1,Open Parking Lot,1,1,0,0,0,3.0,1.0,4.0
+415,457,Güzeloba,18000.0,65.0,60.0,1+1,8,2,2.0,Air Conditioner,1.0,1,1,Open Parking Lot,1,1,250,18000,0,1.0,1.0,2.0
+416,458,Kızılarık,18000.0,100.0,90.0,2+1,3,4,4.0,Air Conditioner,1.0,1,1,Open Parking Lot,1,0,0,0,0,2.0,1.0,3.0
+417,459,Şirinyalı,53000.0,180.0,160.0,3+1,28,8,8.0,Combi Boiler (Natural Gas),2.0,1,1,Open Parking Lot,0,0,0,60000,0,3.0,1.0,4.0
+418,460,Güzeloluk,25000.0,145.0,130.0,3+1,13,4,4.0,None,3.0,1,1,Open Parking Lot,0,0,750,25000,0,3.0,1.0,4.0
+419,461,Yenigün,15000.0,140.0,135.0,3+1,13,3,5.0,Air Conditioner,1.0,1,0,Open Parking Lot,0,1,0,0,0,3.0,1.0,4.0
+420,462,Sedir,12000.0,125.0,120.0,3+1,13,5,5.0,Air Conditioner,2.0,1,1,Open Parking Lot,0,0,0,12000,0,3.0,1.0,4.0
+421,463,Bahçelievler,21700.0,125.0,120.0,3+1,28,2,5.0,Air Conditioner,1.0,1,0,Open Parking Lot,1,0,0,0,0,3.0,1.0,4.0
+422,464,Güzeloba,15000.0,45.0,40.0,1+1,1,1,1.0,Air Conditioner,1.0,0,0,Open Parking Lot,1,0,200,30000,0,1.0,1.0,2.0
+423,465,Güzeloba,22500.0,80.0,70.0,2+1,13,Garden Floor,6.0,None,1.0,1,1,Open Parking Lot,0,1,900,22500,0,2.0,1.0,3.0
+424,466,Fener,21000.0,80.0,70.0,2+1,13,Ground Floor,2.0,Air Conditioner,1.0,1,1,None,1,0,0,42000,0,2.0,1.0,3.0
+425,467,Soğuksu,12500.0,130.0,120.0,3+1,23,2,4.0,None,1.0,1,0,Open Parking Lot,0,0,100,13500,0,3.0,1.0,4.0
+426,468,Kızıltoprak,15000.0,85.0,80.0,2+1,8,Raised Entrance,4.0,Air Conditioner,1.0,1,1,Open Parking Lot,1,0,0,15000,0,2.0,1.0,3.0
+427,469,Güzeloba,15000.0,85.0,65.0,1+1,13,Garden Floor,3.0,Combi Boiler (Natural Gas),1.0,1,0,Open Parking Lot,1,1,1000,20000,0,1.0,1.0,2.0
+428,470,Fener,33000.0,110.0,105.0,2+1,8,2,4.0,Combi Boiler (Natural Gas),1.0,1,1,Open Parking Lot,1,0,2500,35000,0,2.0,1.0,3.0
+429,471,Kızılarık,11000.0,80.0,75.0,2+1,13,Raised Entrance,1.0,Air Conditioner,1.0,1,1,Open Parking Lot,0,0,50,25000,1,2.0,1.0,3.0
+430,472,Yüksekalan,16000.0,165.0,140.0,3+1,18,6,7.0,None,1.0,1,1,Open Parking Lot,0,0,0,16000,0,3.0,1.0,4.0
+431,473,Güzeloba,18000.0,105.0,90.0,2+1,23,Villa,2.0,Air Conditioner,1.0,1,0,Open Parking Lot,1,1,0,0,1,2.0,1.0,3.0
+432,475,Güzeloba,25000.0,140.0,125.0,3+1,18,1,7.0,Air Conditioner,1.0,1,1,Open Parking Lot,1,0,300,20000,0,3.0,1.0,4.0
+433,476,Kızıltoprak,15000.0,80.0,70.0,2+1,18,2,4.0,Air Conditioner,1.0,1,1,Open Parking Lot,0,0,0,0,0,2.0,1.0,3.0
+434,477,Haşimişcan,32000.0,100.0,85.0,2+1,23,1,4.0,Air Conditioner,1.0,1,1,Open Parking Lot,1,0,50,19000,1,2.0,1.0,3.0
+435,478,Şirinyalı,30000.0,160.0,145.0,3+1,28,2,2.0,Air Conditioner,1.0,1,0,None,1,1,0,0,0,3.0,1.0,4.0
+436,479,Çağlayan,55000.0,120.0,110.0,2+1,8,9,10.0,Underfloor Heating,2.0,1,1,Open & Indoor Parking,0,1,3000,55000,0,2.0,1.0,3.0
+437,480,Gençlik,25000.0,145.0,135.0,4+1,28,2,5.0,Air Conditioner,1.0,1,1,Open Parking Lot,0,0,0,25000,0,4.0,1.0,5.0
+438,481,Şirinyalı,25000.0,55.0,50.0,1+1,18,2,2.0,Air Conditioner,1.0,1,0,Open Parking Lot,1,0,0,10000,1,1.0,1.0,2.0
+439,485,Güzeloba,38000.0,210.0,200.0,4+1,13,1,9.0,Combi Boiler (Natural Gas),2.0,1,1,Open Parking Lot,1,0,0,0,0,4.0,1.0,5.0
+440,486,Şirinyalı,45000.0,160.0,155.0,2+1,18,Garden Floor,12.0,Air Conditioner,2.0,1,1,Open & Indoor Parking,0,1,2000,45000,0,2.0,1.0,3.0
+441,487,Soğuksu,15000.0,150.0,130.0,3+1,28,1,3.0,Air Conditioner,1.0,1,0,None,0,0,100,15000,0,3.0,1.0,4.0
+442,488,Kızılarık,20000.0,110.0,100.0,3+1,13,5,7.0,Air Conditioner,1.0,1,1,Open Parking Lot,0,1,0,60000,0,3.0,1.0,4.0
+443,489,Sinan,25000.0,100.0,90.0,2+1,8,3,5.0,Air Conditioner,2.0,1,1,Open Parking Lot,1,0,0,75000,0,2.0,1.0,3.0
+444,491,Fener,22000.0,100.0,75.0,2+1,23,1,4.0,Air Conditioner,1.0,1,0,None,1,0,0,22000,0,2.0,1.0,3.0
+445,492,Meydankavağı,30000.0,180.0,170.0,3+1,18,7,10.0,Air Conditioner,3.0,1,1,Open Parking Lot,1,1,1000,30000,0,3.0,1.0,4.0
+446,493,Yeşilbahçe,13500.0,60.0,48.0,1+1,13,Ground Floor,8.0,Air Conditioner,1.0,0,1,Open & Indoor Parking,0,0,200,13500,0,1.0,1.0,2.0
+447,494,Çağlayan,32500.0,160.0,150.0,3+1,13,4,10.0,Combi Boiler (Natural Gas),1.0,1,1,Open Parking Lot,1,1,0,0,0,3.0,1.0,4.0
+448,495,Güzeloba,30000.0,90.0,85.0,2+1,13,Raised Entrance,4.0,Air Conditioner,2.0,1,1,Open Parking Lot,1,1,1000,35000,0,2.0,1.0,3.0
+449,496,Sedir,12000.0,120.0,100.0,2+1,23,2,4.0,Air Conditioner,1.0,1,0,Open Parking Lot,0,0,100,14000,0,2.0,1.0,3.0
+450,497,Kızılarık,16000.0,135.0,130.0,3+1,0,4,4.0,Air Conditioner,1.0,1,1,Indoor Parking,0,0,150,16000,0,3.0,1.0,4.0
+451,498,Güzeloluk,30000.0,115.0,110.0,2+1,13,2,7.0,Air Conditioner,2.0,1,1,Open Parking Lot,0,1,0,0,0,2.0,1.0,3.0
+452,499,Etiler,15000.0,140.0,135.0,1+1,18,Raised Entrance,3.0,None,1.0,1,0,Open Parking Lot,0,0,0,9500,0,1.0,1.0,2.0
+453,500,Güzeloba,30000.0,100.0,95.0,2+1,3,1,2.0,Air Conditioner,2.0,1,0,Open Parking Lot,1,1,1000,25000,0,2.0,1.0,3.0
+454,501,Demircikara,17500.0,120.0,115.0,2+1,28,3,3.0,Air Conditioner,1.0,1,0,None,0,0,50,35000,0,2.0,1.0,3.0
+455,502,Güzeloba,27500.0,120.0,100.0,2+1,0,2,2.0,Underfloor Heating,2.0,1,0,Open Parking Lot,1,0,20,15000,0,2.0,1.0,3.0
+456,503,Gebizli,17000.0,95.0,80.0,2+1,8,Raised Entrance,4.0,Air Conditioner,1.0,1,1,Open Parking Lot,1,0,0,17000,0,2.0,1.0,3.0
+457,504,Bayındır,13000.0,75.0,65.0,1+1,8,3,5.0,Air Conditioner,1.0,1,1,Open Parking Lot,1,0,0,0,0,1.0,1.0,2.0
+458,505,Muratpaşa,16000.0,95.0,90.0,2+1,13,2,4.0,Air Conditioner,1.0,1,1,Open Parking Lot,0,0,200,16000,0,2.0,1.0,3.0
+459,506,Kızıltoprak,14500.0,90.0,78.0,2+1,13,4,4.0,Air Conditioner,1.0,1,0,Open Parking Lot,0,0,0,16000,0,2.0,1.0,3.0
+460,507,Yeşildere,13000.0,135.0,125.0,3+1,13,2,4.0,Air Conditioner,1.0,1,1,Open Parking Lot,0,0,0,13000,0,3.0,1.0,4.0
+461,508,Şirinyalı,19000.0,85.0,75.0,2+1,8,1,5.0,Air Conditioner,2.0,1,1,None,0,0,1000,0,0,2.0,1.0,3.0
+462,509,Bayındır,17000.0,150.0,140.0,3+1,18,4,10.0,Air Conditioner,1.0,1,1,Open Parking Lot,0,0,0,16000,0,3.0,1.0,4.0
+463,510,Selçuk,15000.0,45.0,40.0,1+1,13,5,5.0,Air Conditioner,1.0,1,0,Open Parking Lot,1,0,100,15000,0,1.0,1.0,2.0
+464,511,Yenigün,26000.0,140.0,130.0,3+1,2,4,4.0,Combi Boiler (Electric),1.0,1,1,Open Parking Lot,1,0,0,0,0,3.0,1.0,4.0
+465,512,Yüksekalan,10750.0,50.0,40.0,1+1,8,2,4.0,Air Conditioner,1.0,0,0,None,1,0,0,500,0,1.0,1.0,2.0
+466,513,Yenigöl,10750.0,100.0,90.0,2+0,0,Ground Floor,4.0,Air Conditioner,1.0,1,0,None,1,0,50,500,0,2.0,0.0,2.0
+467,514,Zerdalilik,24000.0,190.0,175.0,3+1,32,2,4.0,Air Conditioner,1.0,1,0,Open Parking Lot,0,0,300,30000,0,3.0,1.0,4.0
+468,515,Kızılarık,21000.0,150.0,140.0,3+1,4,3,4.0,Air Conditioner,1.0,1,1,Open & Indoor Parking,1,0,200,21000,0,3.0,1.0,4.0
+469,517,Altındağ,14000.0,95.0,90.0,1+1,3,Raised Entrance,5.0,Air Conditioner,1.0,1,1,Open Parking Lot,0,0,0,0,0,1.0,1.0,2.0
+470,518,Çağlayan,28000.0,95.0,90.0,2+1,13,1,2.0,Air Conditioner,2.0,1,0,None,0,0,0,28000,0,2.0,1.0,3.0
+471,519,Yeşilbahçe,30000.0,190.0,180.0,3+1,23,5,9.0,Combi Boiler (Natural Gas),2.0,1,1,Open Parking Lot,0,0,1100,30000,0,3.0,1.0,4.0
+472,520,Konuksever,20000.0,100.0,90.0,2+1,8,3,3.0,Air Conditioner,1.0,1,0,Open Parking Lot,1,0,100,20000,0,2.0,1.0,3.0
+473,521,Güzeloba,25000.0,85.0,80.0,2+1,8,2,2.0,Air Conditioner,2.0,1,0,Open Parking Lot,1,1,1200,50000,0,2.0,1.0,3.0
+474,522,Sinan,13000.0,125.0,120.0,3+1,23,3,5.0,Air Conditioner,1.0,1,0,None,0,0,0,14500,0,3.0,1.0,4.0
+475,523,Kışla,14800.0,65.0,60.0,1+1,8,2,4.0,Air Conditioner,1.0,0,1,None,1,0,0,0,0,1.0,1.0,2.0
+476,525,Güzeloba,15000.0,45.0,40.0,1+1,1,Raised Entrance,1.0,Air Conditioner,1.0,1,0,Open Parking Lot,1,0,200,30000,0,1.0,1.0,2.0
+477,526,Güzeloba,20000.0,60.0,50.0,1+1,2,Garden Floor,3.0,Air Conditioner,1.0,1,1,Indoor Parking,1,1,0,0,0,1.0,1.0,2.0
+478,527,Soğuksu,18900.0,60.0,50.0,1+1,4,3,6.0,Combi Boiler (Natural Gas),1.0,1,1,None,1,0,1,20000,1,1.0,1.0,2.0
+479,528,Yüksekalan,14500.0,70.0,65.0,1+1,23,3,7.0,Air Conditioner,1.0,0,1,None,1,0,100,30000,1,1.0,1.0,2.0
+480,529,Gençlik,90000.0,250.0,220.0,4+1,13,3,6.0,Underfloor Heating,2.0,1,1,Indoor Parking,0,0,0,180000,0,4.0,1.0,5.0
+481,530,Güzeloba,27500.0,105.0,100.0,2+1,8,3,3.0,Air Conditioner,1.0,1,1,Indoor Parking,1,1,500,27500,0,2.0,1.0,3.0
+482,531,Varlık,20500.0,130.0,120.0,3+1,28,1,7.0,Air Conditioner,1.0,1,1,None,0,0,0,20500,1,3.0,1.0,4.0
+483,532,Topçular,17000.0,55.0,50.0,1+1,0,5,8.0,Air Conditioner,1.0,1,1,Open Parking Lot,1,0,1250,17000,0,1.0,1.0,2.0
+484,533,Güzeloba,22000.0,110.0,100.0,2+1,23,3,3.0,Air Conditioner,1.0,1,0,None,1,0,100,22000,0,2.0,1.0,3.0
+485,534,Güzeloba,16000.0,65.0,60.0,1+1,8,1,8.0,Air Conditioner,1.0,0,1,Open Parking Lot,0,1,1000,16000,0,1.0,1.0,2.0
+486,535,Kızılarık,18500.0,140.0,130.0,3+1,8,2,4.0,Combi Boiler (Natural Gas),1.0,1,1,Open Parking Lot,1,0,200,15000,0,3.0,1.0,4.0
+487,536,Memurevleri,15000.0,150.0,140.0,3+1,28,6,8.0,None,1.0,1,1,None,0,0,0,0,0,3.0,1.0,4.0
+488,537,Güzeloba,20000.0,135.0,130.0,3+1,8,1,2.0,Air Conditioner,1.0,1,0,None,0,0,150,20000,0,3.0,1.0,4.0
+489,538,Meydankavağı,21500.0,130.0,105.0,3+1,18,9,9.0,Air Conditioner,1.0,1,1,Open Parking Lot,1,1,600,65000,0,3.0,1.0,4.0
+490,539,Demircikara,12000.0,70.0,65.0,2+1,28,Garden Floor,3.0,None,1.0,0,0,None,0,0,50,24000,0,2.0,1.0,3.0
+491,541,Bahçelievler,40000.0,240.0,230.0,4+1,1,5,5.0,Air Conditioner,3.0,1,1,Open Parking Lot,1,1,0,80000,1,4.0,1.0,5.0
+492,542,Gençlik,20000.0,110.0,100.0,2+1,28,3,4.0,Air Conditioner,1.0,1,1,Open Parking Lot,0,0,0,20000,0,2.0,1.0,3.0
+493,543,Gebizli,12000.0,90.0,85.0,2+1,8,4,4.0,Air Conditioner,1.0,1,0,None,0,0,50,12000,0,2.0,1.0,3.0
+494,544,Varlık,15000.0,120.0,110.0,2+1,23,1,5.0,Air Conditioner,1.0,1,1,Open Parking Lot,0,0,0,30000,0,2.0,1.0,3.0
+495,545,Zerdalilik,30000.0,83.0,75.0,2+1,0,1,3.0,Combi Boiler (Natural Gas),2.0,1,1,Indoor Parking,1,0,0,0,0,2.0,1.0,3.0
+496,546,Çağlayan,55000.0,165.0,150.0,3+1,8,4,6.0,Combi Boiler (Natural Gas),2.0,1,1,Open Parking Lot,1,1,0,110000,0,3.0,1.0,4.0
+497,547,Gebizli,14000.0,100.0,90.0,2+1,8,3,4.0,Air Conditioner,1.0,1,1,Open Parking Lot,0,0,0,0,0,2.0,1.0,3.0
+498,548,Kızılarık,16000.0,110.0,100.0,2+1,2,Raised Entrance,4.0,Air Conditioner,1.0,1,1,Open Parking Lot,0,0,100,20000,0,2.0,1.0,3.0
+499,549,Cumhuriyet,12000.0,140.0,130.0,3+1,23,4,5.0,None,1.0,1,0,Open Parking Lot,0,0,0,12000,0,3.0,1.0,4.0
+500,550,Şirinyalı,26500.0,165.0,145.0,3+1,23,2,4.0,Combi Boiler (Natural Gas),2.0,1,0,Open Parking Lot,1,0,200,26500,0,3.0,1.0,4.0
+501,551,Yeşilbahçe,20000.0,85.0,75.0,2+1,18,Ground Floor,8.0,Air Conditioner,1.0,1,1,Open Parking Lot,1,1,0,0,0,2.0,1.0,3.0
+502,552,Meydankavağı,14500.0,70.0,65.0,2+1,8,Ground Floor,4.0,Air Conditioner,1.0,1,1,Open Parking Lot,0,0,0,0,0,2.0,1.0,3.0
+503,553,Çağlayan,55000.0,100.0,90.0,2+1,0,2,3.0,Combi Boiler (Natural Gas),1.0,1,0,Open Parking Lot,1,0,0,0,0,2.0,1.0,3.0
+504,554,Yenigün,14500.0,145.0,125.0,3+1,23,3,3.0,Air Conditioner,1.0,1,0,Open Parking Lot,0,0,100,15000,0,3.0,1.0,4.0
+505,555,Güzeloba,21000.0,90.0,80.0,2+1,8,1,2.0,Air Conditioner,1.0,1,0,Open Parking Lot,0,1,650,21000,0,2.0,1.0,3.0
+506,556,Altındağ,11000.0,35.0,30.0,1+1,28,Ground Floor,4.0,Air Conditioner,1.0,0,0,None,0,0,0,22000,0,1.0,1.0,2.0
+507,558,Güzeloba,72000.0,220.0,195.0,4+1,23,7,7.0,Central Heating,3.0,1,1,Open Parking Lot,1,1,0,0,0,4.0,1.0,5.0
+508,559,Meltem,22000.0,140.0,130.0,3+1,23,2,8.0,Air Conditioner,1.0,1,1,Open Parking Lot,0,1,500,44000,0,3.0,1.0,4.0
+509,560,Çağlayan,40000.0,395.0,370.0,5+2,13,4,4.0,Combi Boiler (Natural Gas),4.0,1,1,Open Parking Lot,1,0,75,100000,1,5.0,2.0,7.0
+510,561,Meydankavağı,30000.0,180.0,160.0,3+1,13,2,4.0,Air Conditioner,1.0,1,1,Open Parking Lot,1,0,50,30000,0,3.0,1.0,4.0
+511,562,Varlık,12000.0,45.0,40.0,1+1,13,Ground Floor,4.0,Air Conditioner,1.0,1,0,Open Parking Lot,1,0,30,12000,0,1.0,1.0,2.0
+512,563,Meydankavağı,19500.0,140.0,130.0,3+1,13,2,4.0,Air Conditioner,2.0,1,0,Open Parking Lot,1,0,0,0,0,3.0,1.0,4.0
+513,565,Yenigün,25000.0,110.0,100.0,2+1,2,1,4.0,Air Conditioner,2.0,1,1,Indoor Parking,1,1,500,40000,0,2.0,1.0,3.0
+514,566,Güzeloba,55000.0,115.0,100.0,2+1,8,3,3.0,Combi Boiler (Natural Gas),2.0,1,1,Indoor Parking,1,1,0,0,0,2.0,1.0,3.0
+515,567,Kırcami,25000.0,260.0,250.0,3+1,13,5,10.0,Air Conditioner,1.0,1,1,Open Parking Lot,1,0,0,25000,0,3.0,1.0,4.0
+516,568,Meltem,15000.0,80.0,70.0,2+1,18,10,15.0,Air Conditioner,1.0,1,1,Open Parking Lot,0,1,0,0,0,2.0,1.0,3.0
+517,569,Deniz,50000.0,180.0,170.0,3+1,8,3,5.0,Combi Boiler (Natural Gas),3.0,1,1,Open Parking Lot,1,0,500,80000,0,3.0,1.0,4.0
+518,570,Bayındır,25000.0,160.0,150.0,3+1,18,3,7.0,Air Conditioner,1.0,1,1,Open Parking Lot,0,0,200,25000,0,3.0,1.0,4.0
+519,571,Güzeloba,25000.0,100.0,75.0,2+1,8,2,3.0,Air Conditioner,1.0,1,1,Indoor Parking,1,1,1100,80000,0,2.0,1.0,3.0
+520,572,Şirinyalı,55000.0,175.0,150.0,3+1,18,3,5.0,None,2.0,1,1,Open Parking Lot,0,1,1000,100000,0,3.0,1.0,4.0
+521,573,Çağlayan,20000.0,90.0,85.0,2+1,18,9,13.0,Air Conditioner,1.0,1,1,Open Parking Lot,1,1,1600,25000,0,2.0,1.0,3.0
+522,574,Çağlayan,60000.0,196.0,190.0,3+1,13,2,6.0,Combi Boiler (Natural Gas),2.0,1,1,Indoor Parking,0,0,0,60000,0,3.0,1.0,4.0
+523,575,Güzeloba,20000.0,55.0,40.0,1+1,0,Raised Entrance,2.0,Combi Boiler (Natural Gas),1.0,1,1,None,1,0,0,20000,0,1.0,1.0,2.0
+524,577,Altındağ,15000.0,120.0,115.0,3+1,28,1,4.0,Air Conditioner,1.0,1,1,Open Parking Lot,1,0,0,25000,1,3.0,1.0,4.0
+525,579,Kızılarık,15000.0,70.0,60.0,2+1,18,Raised Entrance,4.0,Air Conditioner,1.0,1,0,Open Parking Lot,1,0,50,15000,0,2.0,1.0,3.0
+526,581,Şirinyalı,30000.0,250.0,220.0,3+1,18,Attic,2.0,Air Conditioner,2.0,1,0,None,0,0,0,60000,0,3.0,1.0,4.0
+527,582,Kızıltoprak,27000.0,155.0,145.0,3+1,8,1,5.0,Air Conditioner,2.0,1,1,Open Parking Lot,1,0,0,23000,0,3.0,1.0,4.0
+528,583,Çağlayan,25000.0,65.0,60.0,1+1,23,2,2.0,Air Conditioner,1.0,0,0,None,0,0,75,25000,0,1.0,1.0,2.0
+529,584,Gebizli,14000.0,75.0,70.0,2+1,8,Raised Entrance,4.0,Air Conditioner,1.0,0,1,Open Parking Lot,1,0,0,14000,0,2.0,1.0,3.0
+530,585,Güzeloba,25000.0,150.0,130.0,4+1,3,1,3.0,Combi Boiler (Natural Gas),2.0,1,0,None,0,0,0,25000,0,4.0,1.0,5.0
+531,586,Konuksever,11000.0,75.0,65.0,2+0,8,Raised Entrance,3.0,Air Conditioner,1.0,1,0,Open Parking Lot,0,0,0,11000,0,2.0,0.0,2.0
+532,587,Sedir,12000.0,95.0,85.0,2+1,8,Raised Entrance,5.0,Air Conditioner,1.0,0,1,Open Parking Lot,0,0,0,11000,0,2.0,1.0,3.0
+533,588,Çağlayan,30000.0,80.0,60.0,1+1,8,1,2.0,Air Conditioner,1.0,1,0,Open Parking Lot,0,0,0,0,0,1.0,1.0,2.0
+534,589,Güzeloba,46000.0,165.0,145.0,3+1,18,1,4.0,Combi Boiler (Natural Gas),1.0,1,1,Open Parking Lot,1,0,100,0,1,3.0,1.0,4.0
+535,590,Güzeloba,19000.0,100.0,90.0,2+1,18,3,9.0,Air Conditioner,1.0,1,1,Open Parking Lot,1,0,0,19000,0,2.0,1.0,3.0
+536,591,Altındağ,12750.0,105.0,90.0,2+1,32,2,5.0,Air Conditioner,1.0,1,0,None,0,0,0,0,0,2.0,1.0,3.0
+537,592,Yüksekalan,20000.0,100.0,90.0,2+1,0,3,3.0,Air Conditioner,1.0,1,1,Open & Indoor Parking,0,1,0,0,0,2.0,1.0,3.0
+538,593,Çağlayan,20000.0,170.0,160.0,3+1,23,1,4.0,Air Conditioner,1.0,1,0,Open Parking Lot,0,0,150,22000,0,3.0,1.0,4.0
+539,594,Bayındır,18000.0,145.0,130.0,3+1,23,3,4.0,Air Conditioner,1.0,1,0,Open Parking Lot,1,0,100,18000,0,3.0,1.0,4.0
+540,595,Güzeloba,33000.0,115.0,105.0,2+1,8,1,2.0,Air Conditioner,2.0,1,1,Indoor Parking,0,1,1500,33000,0,2.0,1.0,3.0
+541,596,Üçgen,16000.0,120.0,100.0,3+1,28,Ground Floor,5.0,Air Conditioner,1.0,1,0,None,1,0,100,16000,0,3.0,1.0,4.0
+542,597,Yeşilbahçe,42000.0,195.0,185.0,3.5+1,18,5,10.0,Combi Boiler (Natural Gas),2.0,1,1,Open & Indoor Parking,1,1,1100,85000,0,3.5,1.0,4.5
+543,598,Güzeloba,29000.0,175.0,160.0,3+1,23,6,12.0,Combi Boiler (Natural Gas),1.0,1,1,Open & Indoor Parking,0,1,0,50000,0,3.0,1.0,4.0
+544,599,Çağlayan,25000.0,175.0,160.0,3+1,18,2,4.0,Air Conditioner,1.0,1,1,Open Parking Lot,0,1,0,0,0,3.0,1.0,4.0
+545,600,Güzeloba,32000.0,85.0,80.0,1+1,13,3,9.0,Floor Heating Boiler,1.0,1,1,Open Parking Lot,1,1,0,32000,0,1.0,1.0,2.0
+546,602,Yeşilbahçe,25000.0,240.0,220.0,4+1,18,4,4.0,Air Conditioner,3.0,1,1,Open Parking Lot,0,0,0,25000,0,4.0,1.0,5.0
+547,603,Konuksever,15000.0,80.0,70.0,2+1,0,2,5.0,Air Conditioner,1.0,1,1,Open Parking Lot,0,0,200,15000,0,2.0,1.0,3.0
+548,604,Bahçelievler,17500.0,50.0,45.0,1+1,23,Ground Floor,4.0,Air Conditioner,1.0,1,0,Open Parking Lot,1,0,0,35000,0,1.0,1.0,2.0
+549,605,Çağlayan,35000.0,200.0,180.0,3+1,28,4,4.0,Air Conditioner,1.0,1,0,None,1,0,0,0,0,3.0,1.0,4.0
+550,606,Yeşilbahçe,45000.0,175.0,165.0,3+1,28,9,9.0,Central Heating,1.0,1,1,Open Parking Lot,0,0,1250,50000,0,3.0,1.0,4.0
+551,607,Çağlayan,55000.0,350.0,280.0,4+1,8,2,2.0,Air Conditioner,2.0,1,0,Open Parking Lot,1,0,0,0,0,4.0,1.0,5.0
+552,608,Güzeloba,14500.0,80.0,70.0,2+1,23,Ground Floor,6.0,Air Conditioner,1.0,1,1,Open Parking Lot,1,1,550,50000,0,2.0,1.0,3.0
+553,609,Güzeloba,60000.0,115.0,100.0,2+1,1,2,6.0,Underfloor Heating,2.0,1,1,Open & Indoor Parking,1,1,3000,200000,1,2.0,1.0,3.0
+554,610,Güzeloba,25000.0,160.0,150.0,3+1,13,5,10.0,Combi Boiler (Natural Gas),1.0,1,1,Open Parking Lot,0,0,250,25000,0,3.0,1.0,4.0
+555,611,Yüksekalan,12000.0,100.0,95.0,2+1,13,Raised Entrance,4.0,None,1.0,1,1,Open Parking Lot,0,0,0,12000,0,2.0,1.0,3.0
+556,612,Fener,28000.0,180.0,155.0,3+1,23,12,12.0,Air Conditioner,1.0,1,1,Open Parking Lot,0,0,500,30000,0,3.0,1.0,4.0
+557,613,Güzeloba,12000.0,120.0,100.0,2+1,28,1,1.0,Stove,1.0,1,0,Open Parking Lot,0,0,0,11000,0,2.0,1.0,3.0
+558,614,Fener,20000.0,125.0,100.0,2+1,13,8,8.0,Air Conditioner,1.0,1,1,Open Parking Lot,1,0,400,0,0,2.0,1.0,3.0
+559,615,Cumhuriyet,17000.0,170.0,155.0,3+1,28,1,4.0,None,1.0,1,1,Open Parking Lot,0,0,0,17500,0,3.0,1.0,4.0
+560,616,Güzeloba,17000.0,100.0,90.0,2+1,18,3,9.0,Air Conditioner,1.0,1,1,Open Parking Lot,0,0,0,17000,0,2.0,1.0,3.0
+561,617,Çağlayan,60000.0,165.0,140.0,2+1,18,6,10.0,Combi Boiler (Natural Gas),2.0,1,1,Open Parking Lot,1,1,1500,120000,0,2.0,1.0,3.0
+562,618,Güzeloba,29000.0,130.0,120.0,3+1,4,2,2.0,Air Conditioner,2.0,1,0,Open Parking Lot,1,1,750,29000,0,3.0,1.0,4.0
+563,619,Şirinyalı,27500.0,180.0,165.0,3+1,23,3,8.0,Air Conditioner,1.0,1,1,Open Parking Lot,0,0,150,30000,0,3.0,1.0,4.0
+564,620,Sinan,26000.0,130.0,120.0,2+1,28,5,6.0,Air Conditioner,1.0,1,1,Open Parking Lot,1,0,0,0,0,2.0,1.0,3.0
+565,621,Çağlayan,40000.0,115.0,105.0,2+1,4,2,5.0,Air Conditioner,2.0,1,1,Open & Indoor Parking,1,1,1000,0,0,2.0,1.0,3.0
+566,622,Fener,27500.0,150.0,135.0,3+1,8,2,2.0,Air Conditioner,2.0,1,0,None,0,0,0,0,0,3.0,1.0,4.0
+567,623,Yüksekalan,25000.0,150.0,145.0,4+1,13,3,4.0,Air Conditioner,2.0,1,0,None,1,0,150,25000,0,4.0,1.0,5.0
+568,624,Fener,25000.0,75.0,70.0,2+1,13,Garden Floor,2.0,Air Conditioner,1.0,1,1,Open Parking Lot,1,0,200,0,0,2.0,1.0,3.0
+569,625,Şirinyalı,85000.0,220.0,200.0,3+1,13,10,15.0,Central Heating,2.0,1,1,Indoor Parking,1,1,0,0,0,3.0,1.0,4.0
+570,626,Meydankavağı,16000.0,140.0,125.0,3+1,23,1,10.0,None,1.0,1,1,Open Parking Lot,0,0,0,0,0,3.0,1.0,4.0
+571,627,Yeşilbahçe,35000.0,175.0,160.0,3+1,18,3,5.0,Air Conditioner,1.0,1,1,Open Parking Lot,0,0,300,105000,0,3.0,1.0,4.0
+572,628,Kızılarık,14000.0,90.0,80.0,2+1,3,4,7.0,Air Conditioner,1.0,1,1,Open & Indoor Parking,0,1,500,14000,0,2.0,1.0,3.0
+573,629,Yıldız,15000.0,135.0,125.0,3+1,18,1,4.0,Air Conditioner,1.0,1,0,None,0,0,20,16000,0,3.0,1.0,4.0
+574,630,Güzeloba,25000.0,110.0,100.0,2+1,13,2,3.0,Air Conditioner,1.0,1,0,Open Parking Lot,1,0,0,50000,0,2.0,1.0,3.0
+575,631,Güzeloba,18000.0,50.0,47.0,1+1,8,Raised Entrance,2.0,Air Conditioner,1.0,1,0,Open Parking Lot,1,0,100,30000,0,1.0,1.0,2.0
+576,632,Çağlayan,20000.0,105.0,100.0,2+1,8,6,14.0,Combi Boiler (Natural Gas),1.0,1,1,Open & Indoor Parking,0,0,0,1600,0,2.0,1.0,3.0
+577,633,Sinan,20000.0,80.0,75.0,2+1,0,4,5.0,Air Conditioner,1.0,1,0,Open Parking Lot,0,0,100,19000,0,2.0,1.0,3.0
+578,634,Yeşilova,19000.0,65.0,55.0,1+1,4,8,10.0,Air Conditioner,1.0,1,1,Indoor Parking,1,1,2100,30000,0,1.0,1.0,2.0
+579,635,Güzeloba,13000.0,75.0,70.0,2+1,13,Raised Entrance,4.0,Combi Boiler (Natural Gas),1.0,1,0,Open Parking Lot,0,0,0,0,0,2.0,1.0,3.0
+580,636,Çağlayan,20000.0,75.0,70.0,1+1,4,Raised Entrance,4.0,Air Conditioner,1.0,1,1,Open Parking Lot,1,0,0,20000,0,1.0,1.0,2.0
+581,637,Kışla,13000.0,60.0,50.0,1+1,2,1,4.0,Air Conditioner,1.0,0,1,Open Parking Lot,1,0,0,26000,0,1.0,1.0,2.0
+582,638,Şirinyalı,70000.0,185.0,170.0,3+1,13,15,15.0,Combi Boiler (Natural Gas),2.0,1,1,Open & Indoor Parking,0,1,7000,100000,0,3.0,1.0,4.0
+583,639,Bayındır,14000.0,50.0,40.0,1+1,8,5,5.0,None,1.0,1,1,Open Parking Lot,0,0,250,15000,0,1.0,1.0,2.0
+584,640,Yeşildere,14500.0,120.0,110.0,2+1,4,Raised Entrance,4.0,Combi Boiler (Natural Gas),1.0,1,1,Open Parking Lot,0,1,150,0,0,2.0,1.0,3.0
+585,641,Sinan,20000.0,95.0,85.0,2+1,2,1,4.0,Air Conditioner,1.0,1,1,Indoor Parking,0,1,500,20000,0,2.0,1.0,3.0
+586,642,Şirinyalı,40000.0,220.0,200.0,3+1,13,Attic,2.0,Air Conditioner,2.0,1,0,Indoor Parking,0,1,0,70000,0,3.0,1.0,4.0
+587,643,Çağlayan,30000.0,220.0,200.0,3+1,18,5,8.0,Combi Boiler (Natural Gas),2.0,1,1,Open Parking Lot,1,0,0,30000,0,3.0,1.0,4.0
+588,644,Kızıltoprak,19000.0,85.0,75.0,2+1,0,2,3.0,Air Conditioner,1.0,1,1,Open Parking Lot,0,0,0,0,0,2.0,1.0,3.0
+589,645,Kızıltoprak,19500.0,150.0,140.0,3+1,8,2,4.0,Air Conditioner,1.0,1,1,Open Parking Lot,0,0,0,0,0,3.0,1.0,4.0
+590,646,Varlık,10250.0,45.0,40.0,1+1,28,Raised Entrance,5.0,Air Conditioner,1.0,0,0,Open Parking Lot,1,0,50,10000,0,1.0,1.0,2.0
+591,647,Güzeloba,20000.0,165.0,155.0,3+1,18,9,11.0,Air Conditioner,2.0,1,1,Open Parking Lot,1,1,75,20000,0,3.0,1.0,4.0
+592,648,Fener,17000.0,75.0,65.0,1+1,13,Garden Floor,2.0,Air Conditioner,1.0,1,0,None,1,0,0,18000,0,1.0,1.0,2.0
+593,650,Muratpaşa,14000.0,90.0,75.0,2+1,32,3,3.0,Air Conditioner,1.0,1,0,None,1,0,0,28000,0,2.0,1.0,3.0
+594,651,Ermenek,19250.0,80.0,70.0,1+1,18,1,1.0,Air Conditioner,1.0,1,0,Open Parking Lot,1,0,0,19500,0,1.0,1.0,2.0
+595,652,Varlık,20000.0,160.0,150.0,3+1,28,6,7.0,Air Conditioner,2.0,1,1,None,0,0,0,20000,0,3.0,1.0,4.0
+596,653,Güzeloba,19000.0,70.0,65.0,1+1,13,Raised Entrance,6.0,Combi Boiler (Natural Gas),1.0,1,1,Open Parking Lot,1,1,1000,19000,0,1.0,1.0,2.0
+597,655,Muratpaşa,13000.0,140.0,130.0,3+1,23,4,4.0,Air Conditioner,1.0,1,0,Open Parking Lot,0,0,0,13000,0,3.0,1.0,4.0
+598,657,Doğuyaka,11500.0,60.0,50.0,1+1,8,Attic,5.0,Air Conditioner,1.0,1,1,Open Parking Lot,1,0,250,11500,1,1.0,1.0,2.0
+599,658,Zerdalilik,20000.0,180.0,160.0,5+2,32,4,4.0,Air Conditioner,2.0,1,0,None,0,0,0,20000,0,5.0,2.0,7.0
+600,660,Şirinyalı,50000.0,170.0,160.0,3+1,13,10,12.0,Combi Boiler (Natural Gas),2.0,1,1,Open Parking Lot,1,0,0,50000,0,3.0,1.0,4.0
+601,661,Etiler,16000.0,110.0,100.0,2+1,23,6,6.0,Air Conditioner,1.0,1,1,None,0,0,100,16000,0,2.0,1.0,3.0
+602,662,Kızılsaray,27000.0,210.0,200.0,3+1,32,5,5.0,Air Conditioner,1.0,1,1,None,1,0,0,2100,0,3.0,1.0,4.0
+603,663,Güzeloba,35000.0,85.0,70.0,2+1,18,9,12.0,Air Conditioner,1.0,1,1,Indoor Parking,1,1,900,35000,1,2.0,1.0,3.0
+604,664,Memurevleri,13500.0,130.0,110.0,3+1,28,3,4.0,None,1.0,1,0,None,0,0,0,13500,0,3.0,1.0,4.0
+605,665,Muratpaşa,13000.0,140.0,130.0,3+1,23,3,4.0,None,1.0,1,0,Open Parking Lot,0,0,0,13000,0,3.0,1.0,4.0
+606,666,Kızılarık,18000.0,140.0,135.0,3+1,13,3,4.0,Combi Boiler (Natural Gas),2.0,1,0,Open Parking Lot,1,0,0,18000,0,3.0,1.0,4.0
+607,667,Çağlayan,22750.0,180.0,170.0,3+1,23,1,7.0,Air Conditioner,2.0,1,1,Open Parking Lot,0,1,0,25000,0,3.0,1.0,4.0
+608,668,Varlık,22000.0,150.0,140.0,3+1,28,1,7.0,Air Conditioner,1.0,1,1,Open Parking Lot,0,0,0,25000,0,3.0,1.0,4.0
+609,670,Yeşilbahçe,87500.0,220.0,200.0,3+1,13,15,15.0,Combi Boiler (Natural Gas),2.0,1,1,Indoor Parking,1,1,4000,175000,0,3.0,1.0,4.0
+610,671,Çağlayan,33000.0,180.0,150.0,3+1,13,2,2.0,Air Conditioner,2.0,1,0,None,1,0,250,66000,0,3.0,1.0,4.0
+611,672,Bayındır,13500.0,70.0,60.0,1+1,8,5,5.0,Air Conditioner,1.0,1,1,Open Parking Lot,1,0,0,0,0,1.0,1.0,2.0
+612,673,Kışla,15800.0,65.0,60.0,1+1,8,2,3.0,Air Conditioner,1.0,0,1,None,1,0,0,0,0,1.0,1.0,2.0
+613,674,Bayındır,18000.0,115.0,105.0,3+1,18,2,4.0,Air Conditioner,1.0,1,1,Open Parking Lot,1,0,0,0,0,3.0,1.0,4.0
+614,675,Güzeloba,18000.0,75.0,70.0,1+1,8,Raised Entrance,3.0,Air Conditioner,1.0,1,0,None,1,0,0,36000,0,1.0,1.0,2.0
+615,676,Yeşilbahçe,36000.0,180.0,170.0,3+1,32,10,10.0,Central Heating,2.0,1,1,Open Parking Lot,0,0,1500,36000,0,3.0,1.0,4.0
+616,677,Güzeloba,33000.0,155.0,150.0,2+1,8,2,2.0,Air Conditioner,2.0,1,0,None,1,0,200,33000,0,2.0,1.0,3.0
+617,679,Güzeloba,18000.0,65.0,60.0,1+1,8,Ground Floor,2.0,Air Conditioner,1.0,1,0,Open Parking Lot,1,1,250,18000,0,1.0,1.0,2.0
+618,680,Sinan,15000.0,110.0,100.0,2+1,28,Ground Floor,4.0,Air Conditioner,1.0,1,0,Open Parking Lot,1,0,0,0,0,2.0,1.0,3.0
+619,681,Soğuksu,19000.0,55.0,45.0,1+1,4,2,6.0,Air Conditioner,1.0,1,1,Open Parking Lot,1,0,0,0,0,1.0,1.0,2.0
+620,682,Güzeloba,20000.0,140.0,100.0,3+1,18,4,9.0,Combi Boiler (Natural Gas),2.0,1,1,Open Parking Lot,0,1,200,20000,0,3.0,1.0,4.0
+621,683,Yenigün,12800.0,70.0,60.0,1+1,8,Ground Floor,4.0,Air Conditioner,1.0,1,0,Open Parking Lot,0,0,0,0,1,1.0,1.0,2.0
+622,684,Güzeloba,17500.0,100.0,98.0,2+1,18,2,4.0,Combi Boiler (Natural Gas),1.0,1,0,None,0,1,0,0,0,2.0,1.0,3.0
+623,685,Yüksekalan,15000.0,115.0,100.0,2+1,8,1,3.0,Air Conditioner,1.0,1,0,Open Parking Lot,0,0,150,15000,0,2.0,1.0,3.0
+624,686,Muratpaşa,12000.0,85.0,75.0,2+1,8,3,4.0,Air Conditioner,1.0,1,1,Open Parking Lot,0,0,0,0,0,2.0,1.0,3.0
+625,687,Tahılpazarı,17000.0,70.0,55.0,1+1,18,2,5.0,Air Conditioner,1.0,0,1,None,1,0,350,34000,1,1.0,1.0,2.0
+626,688,Bahçelievler,30000.0,150.0,130.0,3+1,23,6,7.0,Combi Boiler (Natural Gas),1.0,1,1,Open Parking Lot,1,0,0,30000,0,3.0,1.0,4.0
+627,689,Çağlayan,23500.0,180.0,170.0,3+1,23,1,7.0,Air Conditioner,2.0,1,1,Open Parking Lot,0,1,0,25000,0,3.0,1.0,4.0
+628,690,Kızılsaray,25000.0,220.0,200.0,3+1,23,6,6.0,Air Conditioner,1.0,1,1,None,1,0,100,25000,0,3.0,1.0,4.0
+629,691,Güzeloba,18000.0,65.0,60.0,1+1,13,1,2.0,Air Conditioner,1.0,0,0,Open Parking Lot,1,1,0,18000,0,1.0,1.0,2.0
+630,692,Konuksever,14000.0,110.0,90.0,2+1,8,5,5.0,None,1.0,1,0,None,1,0,200,0,1,2.0,1.0,3.0
+631,693,Memurevleri,13000.0,200.0,170.0,3+1,28,4,4.0,None,1.0,1,0,None,0,0,200,13000,1,3.0,1.0,4.0
+632,694,Güzeloba,17000.0,85.0,75.0,2+1,13,Garden Floor,3.0,Air Conditioner,1.0,1,1,Open Parking Lot,1,0,120,36000,0,2.0,1.0,3.0
+633,695,Bahçelievler,20000.0,115.0,105.0,2+1,13,3,7.0,Air Conditioner,1.0,1,1,None,1,0,400,20000,0,2.0,1.0,3.0
+634,696,Muratpaşa,12000.0,90.0,70.0,2+1,18,1,4.0,Air Conditioner,1.0,1,0,Open Parking Lot,0,0,80,12000,0,2.0,1.0,3.0
+635,697,Güzeloba,20000.0,55.0,50.0,1+1,0,Raised Entrance,2.0,Air Conditioner,1.0,1,1,Open Parking Lot,1,0,0,20000,0,1.0,1.0,2.0
+636,698,Yeşildere,12000.0,110.0,100.0,3+1,8,3,4.0,Air Conditioner,1.0,1,0,Open Parking Lot,0,1,500,12000,0,3.0,1.0,4.0
+637,699,Gebizli,12000.0,85.0,75.0,2+1,8,1,4.0,Air Conditioner,1.0,1,1,Open Parking Lot,0,0,0,12000,0,2.0,1.0,3.0
+638,700,Güzeloba,38500.0,65.0,55.0,2+1,2,Attic,3.0,Air Conditioner,2.0,1,0,Open & Indoor Parking,1,1,0,0,0,2.0,1.0,3.0
+639,701,Güvenlik,11000.0,60.0,50.0,1+1,23,4,4.0,Air Conditioner,1.0,1,0,Open Parking Lot,0,0,100,11000,0,1.0,1.0,2.0
+640,702,Yıldız,14000.0,110.0,100.0,2+1,18,2,3.0,Air Conditioner,1.0,1,0,Open Parking Lot,1,0,0,14000,0,2.0,1.0,3.0
+641,703,Fener,26000.0,190.0,180.0,3+1,13,1,13.0,Combi Boiler (Natural Gas),2.0,1,1,Open Parking Lot,1,0,0,0,0,3.0,1.0,4.0
+642,704,Güzeloba,16000.0,110.0,95.0,2+1,13,1,2.0,Air Conditioner,1.0,1,0,None,1,1,350,16000,0,2.0,1.0,3.0
+643,705,Kızılarık,15000.0,110.0,100.0,2+1,3,2,4.0,None,1.0,1,1,Open Parking Lot,0,0,0,15000,0,2.0,1.0,3.0
+644,706,Sedir,15000.0,90.0,80.0,2+1,8,4,5.0,Air Conditioner,1.0,1,1,Open Parking Lot,0,0,0,15000,0,2.0,1.0,3.0
+645,707,Çağlayan,28000.0,62.0,52.0,1+1,8,2,3.0,Air Conditioner,1.0,0,0,Open Parking Lot,1,0,0,0,0,1.0,1.0,2.0
+646,708,Yıldız,13000.0,150.0,135.0,3+1,23,4,5.0,Air Conditioner,1.0,1,0,Open Parking Lot,0,0,0,13500,0,3.0,1.0,4.0
+647,709,Konuksever,11000.0,135.0,125.0,3+1,32,2,4.0,Air Conditioner,1.0,1,0,Open Parking Lot,0,0,0,0,0,3.0,1.0,4.0
+648,710,Çaybaşı,15500.0,60.0,55.0,1+1,8,Garden Floor,5.0,Air Conditioner,1.0,1,1,None,1,0,0,28000,0,1.0,1.0,2.0
+649,711,Bayındır,25000.0,150.0,145.0,3+1,18,3,5.0,Air Conditioner,1.0,1,0,Open Parking Lot,1,0,0,25000,0,3.0,1.0,4.0
+650,712,Şirinyalı,35000.0,160.0,150.0,3+1,13,2,5.0,Floor Heating Boiler,2.0,1,1,Open Parking Lot,1,0,0,0,0,3.0,1.0,4.0
+651,713,Konuksever,14000.0,140.0,130.0,3+1,18,2,3.0,Air Conditioner,1.0,1,0,Open Parking Lot,0,0,0,0,0,3.0,1.0,4.0
+652,714,Meltem,27000.0,145.0,140.0,3+1,13,4,8.0,Combi Boiler (Natural Gas),1.0,1,1,Open Parking Lot,1,0,0,0,0,3.0,1.0,4.0
+653,715,Güzeloba,15000.0,50.0,45.0,1+1,4,Garden Floor,2.0,Air Conditioner,1.0,1,0,None,1,1,2000,15000,0,1.0,1.0,2.0
+654,716,Kızılarık,11500.0,90.0,80.0,2+1,8,Raised Entrance,4.0,Combi Boiler (Natural Gas),1.0,1,1,Open Parking Lot,0,1,0,0,0,2.0,1.0,3.0
+655,717,Fener,15000.0,60.0,60.0,1+1,13,Garden Floor,4.0,Air Conditioner,1.0,1,0,None,1,0,0,15000,0,1.0,1.0,2.0
+656,718,Çağlayan,30000.0,180.0,160.0,3+1,18,4,10.0,Combi Boiler (Natural Gas),1.0,1,1,Open Parking Lot,0,1,1000,30000,0,3.0,1.0,4.0
+657,719,Güzeloba,19000.0,85.0,80.0,2+1,18,7,12.0,Air Conditioner,1.0,1,1,Open Parking Lot,1,1,500,19000,0,2.0,1.0,3.0
+658,721,Yeşildere,15000.0,140.0,130.0,2+1,8,Raised Entrance,5.0,Central Heating,2.0,1,1,Open Parking Lot,1,0,0,20000,0,2.0,1.0,3.0
+659,722,Güzeloluk,35000.0,95.0,90.0,1+1,4,Garden Floor,4.0,Combi Boiler (Natural Gas),1.0,1,1,Open & Indoor Parking,1,1,1500,100000,0,1.0,1.0,2.0
+660,723,Güzeloba,19000.0,70.0,60.0,1+1,13,Garden Floor,6.0,Combi Boiler (Natural Gas),1.0,1,1,Open Parking Lot,1,1,1000,19000,0,1.0,1.0,2.0
+661,724,Deniz,23000.0,105.0,85.0,2+1,8,2,4.0,Air Conditioner,1.0,1,1,Indoor Parking,0,1,700,23000,0,2.0,1.0,3.0
+662,725,Memurevleri,13000.0,95.0,90.0,2+1,13,Garden Floor,5.0,Air Conditioner,1.0,1,0,Open Parking Lot,1,0,0,12000,0,2.0,1.0,3.0
+663,726,Kızılarık,11000.0,90.0,85.0,2+1,13,Raised Entrance,4.0,Air Conditioner,1.0,1,1,Open Parking Lot,0,0,100,11500,0,2.0,1.0,3.0
+664,728,Altındağ,20000.0,135.0,125.0,3+1,18,4,4.0,Combi Boiler (Natural Gas),1.0,1,0,Indoor Parking,1,0,30,0,1,3.0,1.0,4.0
+665,730,Güzeloba,12000.0,85.0,40.0,1+0,8,2,3.0,Air Conditioner,1.0,1,0,Open Parking Lot,1,0,0,0,0,1.0,0.0,1.0
+666,731,Güzeloba,17500.0,50.0,45.0,1+1,8,Raised Entrance,2.0,Air Conditioner,1.0,1,0,None,1,1,50,40000,0,1.0,1.0,2.0
+667,732,Gençlik,25000.0,150.0,135.0,3+1,32,3,4.0,Air Conditioner,1.0,1,0,None,0,0,0,0,0,3.0,1.0,4.0
+668,733,Güzeloba,20000.0,45.0,40.0,1+1,2,1,3.0,Air Conditioner,1.0,1,1,Indoor Parking,1,1,0,0,0,1.0,1.0,2.0
+669,734,Muratpaşa,20000.0,140.0,120.0,2+1,13,1,4.0,Air Conditioner,2.0,1,0,Open Parking Lot,0,0,60,25000,0,2.0,1.0,3.0
+670,735,Kızılarık,12000.0,80.0,70.0,2+1,13,Raised Entrance,3.0,Air Conditioner,1.0,1,1,Open Parking Lot,0,0,0,12000,0,2.0,1.0,3.0
+671,737,Gebizli,13000.0,100.0,95.0,3+1,8,Raised Entrance,4.0,Combi Boiler (Natural Gas),1.0,1,1,Open Parking Lot,0,0,0,15900,0,3.0,1.0,4.0
+672,738,Çağlayan,40000.0,130.0,120.0,3+1,8,1,5.0,Air Conditioner,2.0,1,1,Open Parking Lot,1,0,300,80000,0,3.0,1.0,4.0
+673,739,Üçgen,15000.0,140.0,130.0,3+1,23,3,5.0,Solar Energy,1.0,1,0,Open Parking Lot,0,0,50,15000,1,3.0,1.0,4.0
+674,740,Fener,20000.0,90.0,85.0,2+1,8,Ground Floor,6.0,Air Conditioner,1.0,1,1,Open Parking Lot,0,0,150,40000,1,2.0,1.0,3.0
+675,741,Yeşilbahçe,87500.0,225.0,190.0,3+1,13,15,15.0,Combi Boiler (Natural Gas),2.0,1,1,Indoor Parking,1,1,4000,0,0,3.0,1.0,4.0
+676,743,Deniz,15000.0,70.0,60.0,1+1,32,4,4.0,Air Conditioner,1.0,0,0,None,1,0,0,30000,0,1.0,1.0,2.0
+677,744,Güzeloba,22000.0,55.0,45.0,1+1,8,1,2.0,Air Conditioner,1.0,1,0,Open Parking Lot,1,1,1750,0,0,1.0,1.0,2.0
+678,745,Etiler,20000.0,100.0,90.0,2+1,13,3,3.0,Air Conditioner,1.0,1,0,Open Parking Lot,1,0,0,20000,0,2.0,1.0,3.0
+679,746,Çağlayan,35500.0,160.0,145.0,3+1,18,3,5.0,Combi Boiler (Natural Gas),1.0,1,1,Open Parking Lot,1,0,0,45000,0,3.0,1.0,4.0
+680,747,Yüksekalan,15000.0,45.0,40.0,1+1,0,Raised Entrance,4.0,Combi Boiler (Natural Gas),1.0,0,1,Open & Indoor Parking,0,1,0,15000,0,1.0,1.0,2.0
+681,748,Yenigün,17500.0,140.0,130.0,3+1,18,2,8.0,Air Conditioner,1.0,1,1,Open Parking Lot,0,1,250,36000,0,3.0,1.0,4.0
+682,749,Güzelbağ,30000.0,110.0,100.0,2+1,8,2,2.0,Air Conditioner,2.0,0,1,None,1,0,400,55000,0,2.0,1.0,3.0
+683,750,Güzeloba,45000.0,120.0,110.0,2+1,8,1,2.0,Air Conditioner,2.0,0,1,Indoor Parking,1,1,1800,60000,0,2.0,1.0,3.0
+684,751,Meltem,22500.0,155.0,145.0,3+1,23,8,15.0,Air Conditioner,2.0,1,1,Open Parking Lot,1,1,500,22500,0,3.0,1.0,4.0
+685,752,Şirinyalı,25000.0,165.0,160.0,3+1,13,7,10.0,None,2.0,1,1,Open Parking Lot,0,1,2000,25000,0,3.0,1.0,4.0
+686,753,Gebizli,26000.0,110.0,100.0,2+1,4,2,5.0,Central Heating (With Metering),2.0,1,1,Indoor Parking,1,1,0,0,0,2.0,1.0,3.0
+687,754,Şirinyalı,20000.0,175.0,165.0,3+1,28,3,5.0,None,2.0,1,1,Open Parking Lot,0,0,0,0,0,3.0,1.0,4.0
+688,755,Gebizli,15000.0,115.0,100.0,2+1,8,4,4.0,Air Conditioner,1.0,1,1,Open Parking Lot,0,0,0,15000,0,2.0,1.0,3.0
+689,756,Yenigün,15000.0,80.0,70.0,2+1,8,Raised Entrance,3.0,Air Conditioner,1.0,1,1,Open Parking Lot,1,0,0,15000,0,2.0,1.0,3.0
+690,757,Çağlayan,30000.0,160.0,135.0,3+1,13,4,10.0,Combi Boiler (Natural Gas),1.0,1,1,Open Parking Lot,1,1,400,70000,0,3.0,1.0,4.0
+691,758,Bayındır,18000.0,185.0,165.0,4+1,13,8,8.0,Combi Boiler (Natural Gas),1.0,1,1,Open & Indoor Parking,1,0,0,0,0,4.0,1.0,5.0
+692,759,Güzeloba,20000.0,150.0,140.0,3+1,13,8,11.0,Air Conditioner,1.0,1,1,None,0,0,150,20000,0,3.0,1.0,4.0
+693,760,Güzeloba,40000.0,120.0,100.0,2+1,8,2,3.0,Air Conditioner,2.0,1,1,Indoor Parking,1,1,1200,80000,0,2.0,1.0,3.0
+694,762,Kışla,15800.0,55.0,50.0,1+1,8,4,4.0,Air Conditioner,1.0,1,1,None,1,0,0,0,0,1.0,1.0,2.0
+695,763,Meydankavağı,19000.0,150.0,140.0,3+1,18,1,4.0,None,2.0,1,1,Open Parking Lot,0,0,150,20000,0,3.0,1.0,4.0
+696,764,Üçgen,25000.0,180.0,160.0,4+1,4,4,4.0,Air Conditioner,2.0,1,1,Open Parking Lot,0,0,0,0,0,4.0,1.0,5.0
+697,765,Kızılarık,14000.0,110.0,100.0,2+1,8,2,4.0,Combi Boiler (Natural Gas),1.0,1,1,Open Parking Lot,0,1,0,0,0,2.0,1.0,3.0
+698,766,Çağlayan,30000.0,85.0,75.0,2+1,4,Ground Floor,7.0,Combi Boiler (Natural Gas),1.0,1,1,Indoor Parking,1,0,1800,45000,0,2.0,1.0,3.0
+699,767,Sinan,15000.0,125.0,110.0,3+1,32,1,4.0,Air Conditioner,1.0,1,0,Open Parking Lot,0,0,0,15000,0,3.0,1.0,4.0
+700,769,Bahçelievler,25000.0,150.0,130.0,2+1,32,5,5.0,Central Heating,1.0,1,1,Open Parking Lot,0,0,1000,30000,0,2.0,1.0,3.0
+701,770,Kışla,15500.0,95.0,85.0,2+1,13,1,3.0,Air Conditioner,1.0,1,0,Open Parking Lot,0,0,0,15500,0,2.0,1.0,3.0
+702,771,Çağlayan,20000.0,70.0,65.0,1+1,3,1,3.0,Air Conditioner,1.0,1,1,None,1,0,0,20000,0,1.0,1.0,2.0
+703,773,Güzeloba,15000.0,50.0,45.0,1+1,8,Garden Floor,2.0,Air Conditioner,1.0,1,1,Open Parking Lot,1,0,0,29000,0,1.0,1.0,2.0
+704,774,Konuksever,15000.0,120.0,105.0,2+1,8,1,3.0,Air Conditioner,2.0,1,0,Open Parking Lot,0,0,0,15000,0,2.0,1.0,3.0
+705,775,Kışla,13500.0,130.0,115.0,3+1,28,5,5.0,Air Conditioner,2.0,1,0,Open Parking Lot,0,0,50,14000,0,3.0,1.0,4.0
+706,776,Güzeloba,22000.0,85.0,75.0,2+1,8,Raised Entrance,4.0,Air Conditioner,1.0,1,1,Open Parking Lot,1,1,400,22000,0,2.0,1.0,3.0
+707,777,Çağlayan,23000.0,100.0,90.0,2+1,13,1,2.0,Air Conditioner,1.0,1,0,Open Parking Lot,0,0,250,23000,0,2.0,1.0,3.0
+708,778,Muratpaşa,25000.0,55.0,52.0,1+1,0,2,4.0,Underfloor Heating,1.0,1,1,Open Parking Lot,1,0,300,20000,1,1.0,1.0,2.0
+709,779,Güzeloba,30000.0,135.0,125.0,3+1,13,3,3.0,Combi Boiler (Natural Gas),2.0,1,0,Open Parking Lot,1,0,0,30000,0,3.0,1.0,4.0
+710,781,Meydankavağı,40000.0,180.0,170.0,3+1,13,2,3.0,Combi Boiler (Natural Gas),2.0,1,1,Indoor Parking,0,1,1250,80000,1,3.0,1.0,4.0
+711,783,Çağlayan,14350.0,70.0,65.0,1+1,8,2,4.0,Air Conditioner,1.0,1,1,None,1,0,0,16000,0,1.0,1.0,2.0
+712,784,Çaybaşı,25000.0,140.0,125.0,2+1,18,1,7.0,Air Conditioner,1.0,0,1,None,1,0,200,20000,1,2.0,1.0,3.0
+713,786,Güzeloba,25000.0,130.0,120.0,3+1,8,2,3.0,Air Conditioner,2.0,1,0,Open Parking Lot,0,0,1000,25000,0,3.0,1.0,4.0
+714,787,Kızılarık,14999.0,120.0,95.0,2+1,8,2,6.0,Air Conditioner,1.0,1,1,Open Parking Lot,0,1,200,15000,0,2.0,1.0,3.0
+715,788,Zerdalilik,29995.0,95.0,85.0,2+1,2,Raised Entrance,4.0,Combi Boiler (Natural Gas),1.0,1,1,Indoor Parking,1,1,350,35000,0,2.0,1.0,3.0
+716,789,Yeşilbahçe,27000.0,125.0,115.0,2+1,13,3,5.0,Combi Boiler (Natural Gas),1.0,1,1,Open Parking Lot,0,0,150,27000,0,2.0,1.0,3.0
+717,790,Şirinyalı,25000.0,170.0,160.0,3+1,23,6,10.0,None,1.0,1,1,Open Parking Lot,0,1,0,0,0,3.0,1.0,4.0
+718,791,Çağlayan,30000.0,120.0,110.0,2+1,18,15,15.0,Air Conditioner,1.0,1,1,Open Parking Lot,0,1,1600,60000,0,2.0,1.0,3.0
+719,792,Şirinyalı,40000.0,90.0,80.0,2+1,23,3,3.0,Air Conditioner,1.0,1,0,Open Parking Lot,1,0,0,0,0,2.0,1.0,3.0
+720,793,Bayındır,15000.0,145.0,130.0,3+1,28,1,4.0,None,1.0,1,0,Open Parking Lot,0,0,75,0,0,3.0,1.0,4.0
+721,794,Yeşilbahçe,25000.0,150.0,140.0,3+1,32,1,4.0,Air Conditioner,1.0,1,0,Open Parking Lot,0,0,0,0,0,3.0,1.0,4.0
+722,795,Kızıltoprak,20000.0,160.0,150.0,3+1,13,2,5.0,None,1.0,1,1,Open Parking Lot,0,1,0,20000,0,3.0,1.0,4.0
+723,796,Güzeloba,20000.0,105.0,97.0,1+1,8,2,2.0,Air Conditioner,1.0,1,0,Open Parking Lot,1,0,0,40000,0,1.0,1.0,2.0
+724,797,Üçgen,15000.0,140.0,135.0,3+1,28,6,6.0,Air Conditioner,1.0,1,0,None,0,0,100,15000,0,3.0,1.0,4.0
+725,798,Şirinyalı,23000.0,150.0,140.0,3+1,13,2,5.0,None,2.0,1,1,Open Parking Lot,0,1,575,23000,0,3.0,1.0,4.0
+726,799,Güzeloba,14000.0,45.0,40.0,1+1,28,Ground Floor,7.0,Air Conditioner,1.0,0,1,Open Parking Lot,1,1,500,15000,0,1.0,1.0,2.0
+727,800,Sinan,15000.0,120.0,100.0,3+1,28,3,4.0,Air Conditioner,2.0,1,0,None,0,0,100,15000,0,3.0,1.0,4.0
+728,801,Çağlayan,45000.0,200.0,180.0,4+1,13,9,15.0,Combi Boiler (Natural Gas),3.0,1,1,Open Parking Lot,1,1,0,45000,0,4.0,1.0,5.0
+729,803,Kızılarık,13500.0,65.0,55.0,1+1,0,2,4.0,Air Conditioner,1.0,1,1,Open Parking Lot,0,0,0,15000,0,1.0,1.0,2.0
+730,807,Kışla,25000.0,150.0,135.0,3+1,3,5,6.0,Combi Boiler (Natural Gas),2.0,1,1,Indoor Parking,0,0,500,50000,0,3.0,1.0,4.0
+731,808,Altındağ,21750.0,180.0,155.0,3+1,23,2,7.0,Air Conditioner,1.0,1,1,Open Parking Lot,1,0,0,30000,0,3.0,1.0,4.0
+732,809,Meydankavağı,29500.0,180.0,160.0,3+1,23,3,8.0,Combi Boiler (Natural Gas),2.0,1,1,Open Parking Lot,0,0,500,33000,0,3.0,1.0,4.0
+733,810,Varlık,26750.0,150.0,130.0,2+1,2,6,6.0,Combi Boiler (Natural Gas),2.0,1,1,Open Parking Lot,1,0,0,30000,0,2.0,1.0,3.0
+734,811,Güzeloba,25000.0,90.0,80.0,2+1,4,2,2.0,Air Conditioner,1.0,1,0,Open Parking Lot,1,0,0,0,0,2.0,1.0,3.0
+735,812,Fener,25000.0,65.0,55.0,1+1,4,1,3.0,Air Conditioner,1.0,0,1,Open Parking Lot,1,0,0,25000,0,1.0,1.0,2.0
+736,813,Tahılpazarı,11000.0,110.0,95.0,2+1,28,5,5.0,Air Conditioner,1.0,1,0,Open Parking Lot,0,0,100,11000,0,2.0,1.0,3.0
+737,814,Kızılarık,17800.0,125.0,112.0,2+1,4,1,5.0,Air Conditioner,2.0,1,1,Open Parking Lot,1,1,1100,35000,0,2.0,1.0,3.0
+738,815,Güzeloba,13000.0,60.0,50.0,1+1,13,Garden Floor,2.0,Air Conditioner,1.0,1,0,Open Parking Lot,1,1,0,0,0,1.0,1.0,2.0
+739,816,Meydankavağı,22000.0,220.0,180.0,4+1,13,4,5.0,None,2.0,1,1,Open Parking Lot,0,0,150,22000,0,4.0,1.0,5.0
+740,818,Güzeloba,25000.0,115.0,105.0,2+1,13,Raised Entrance,2.0,Air Conditioner,1.0,1,0,Open Parking Lot,1,0,200,25000,0,2.0,1.0,3.0
+741,819,Fener,20000.0,90.0,80.0,2+1,23,Ground Floor,15.0,Air Conditioner,1.0,1,1,Indoor Parking,0,1,1250,40000,0,2.0,1.0,3.0
+742,820,Yenigün,13000.0,110.0,100.0,2+1,13,4,4.0,Air Conditioner,1.0,1,0,Open Parking Lot,0,0,50,13000,0,2.0,1.0,3.0
+743,821,Çağlayan,30000.0,150.0,140.0,3+1,18,1,8.0,Combi Boiler (Natural Gas),1.0,1,1,Indoor Parking,1,1,0,0,0,3.0,1.0,4.0
+744,822,Yenigün,16000.0,115.0,110.0,2+1,13,2,5.0,Air Conditioner,1.0,1,1,Open Parking Lot,0,0,150,16000,0,2.0,1.0,3.0
+745,823,Güzeloba,16000.0,120.0,110.0,2+1,18,2,3.0,Air Conditioner,1.0,1,1,Open Parking Lot,0,0,250,16000,0,2.0,1.0,3.0
+746,825,Soğuksu,25000.0,170.0,160.0,3+1,13,11,17.0,Combi Boiler (Natural Gas),1.0,1,1,Open & Indoor Parking,1,0,0,25000,0,3.0,1.0,4.0
+747,826,Şirinyalı,30000.0,220.0,200.0,5+1,13,12,13.0,Air Conditioner,2.0,1,1,Open Parking Lot,0,0,0,30000,0,5.0,1.0,6.0
+748,827,Muratpaşa,20000.0,70.0,65.0,2+1,8,Attic,5.0,Combi Boiler (Natural Gas),1.0,1,1,Open Parking Lot,1,0,500,20000,1,2.0,1.0,3.0
+749,828,Güzeloba,17500.0,100.0,80.0,2+1,18,1,4.0,Air Conditioner,2.0,1,0,None,1,0,300,25000,0,2.0,1.0,3.0
